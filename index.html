@@ -3,205 +3,726 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>JP Software Solution | Jitendra Patidar Dev - Custom Billing Software</title>
-  <meta name="description" content="JP Software Solution by Jitendra Patidar Dev - Custom offline-first desktop billing, GST invoice, and automated Google Drive backup software in Mandsaur, MP." />
-  <meta name="keywords" content="JP Software Solution, Jitendra Patidar Dev, Billing Software Mandsaur, Offline Billing Software, Custom Software Developer" />
+  <title>JP Software Solution | Jitendra Patidar Dev - Offline Billing &amp; Custom Software</title>
+  <meta name="description" content="JP Software Solution by Jitendra Patidar Dev — Fast 100% offline GST &amp; Estimate billing software, Google Drive DB backup, and school marksheet systems in Mandsaur, MP." />
+  <meta name="keywords" content="JP Software Solution, Jitendra Patidar Dev, Offline Billing Software Mandsaur, GST Billing Software, School Marksheet Software, Custom Software Developer MP" />
+  <meta name="author" content="Jitendra Patidar" />
+  <link rel="canonical" href="https://jitendrapatidardev.github.io/jp-software-solution/" />
+
+  <!-- Open Graph for WhatsApp & Social Sharing -->
+  <meta property="og:title" content="JP Software Solution | Jitendra Patidar Dev" />
+  <meta property="og:description" content="Custom Offline Billing, Google Drive Auto-Backup &amp; School Management Software. Zero Monthly Server Fees." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://jitendrapatidardev.github.io/jp-software-solution/" />
+
+  <!-- Structured Data for Google Search Ranking -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "JP Software Solution",
+    "founder": {
+      "@type": "Person",
+      "name": "Jitendra Patidar",
+      "sameAs": "https://github.com/jitendrapatidardev"
+    },
+    "url": "https://jitendrapatidardev.github.io/jp-software-solution/",
+    "telephone": "+91-7247489015",
+    "email": "jitendrapatidar36920@gmail.com",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Mandsaur",
+      "addressRegion": "Madhya Pradesh",
+      "addressCountry": "IN"
+    },
+    "description": "Custom offline desktop billing software, GST invoicing, Google Drive database backup, and school marksheet generation systems."
+  }
+  </script>
+
   <style>
-    * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', system-ui, sans-serif; scroll-behavior: smooth; }
+    :root {
+      --bg-dark: #090d16;
+      --bg-card: #111827;
+      --bg-card-hover: #162033;
+      --primary: #38bdf8;
+      --secondary: #a855f7;
+      --accent: #10b981;
+      --text-main: #f8fafc;
+      --text-muted: #cbd5e1;
+      --border-subtle: rgba(148, 163, 184, 0.16);
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
     body {
-      background: radial-gradient(circle at top left, #1e1b4b, #0f172a 45%, #020617);
-      color: #f8fafc;
+      background-color: var(--bg-dark);
+      color: var(--text-main);
       line-height: 1.6;
       overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
     }
+
+    /* Sticky Navbar - Solid color instead of blur for 60fps zero-lag scrolling */
     nav {
-      display: flex; justify-content: space-between; align-items: center;
-      padding: 18px 8%; background: rgba(15, 23, 42, 0.8);
-      backdrop-filter: blur(12px); position: sticky; top: 0; z-index: 100;
-      border-bottom: 1px solid rgba(56, 189, 248, 0.2);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 7%;
+      background-color: rgba(9, 13, 22, 0.96);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      border-bottom: 1px solid rgba(56, 189, 248, 0.22);
     }
+
     .logo {
-      font-size: 1.5rem; font-weight: 800;
-      background: linear-gradient(90deg, #38bdf8, #a855f7, #ec4899);
-      -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+      font-size: 1.4rem;
+      font-weight: 800;
+      letter-spacing: -0.3px;
+      background: linear-gradient(90deg, #38bdf8, #a855f7);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      text-decoration: none;
     }
-    .nav-links a { color: #cbd5e1; text-decoration: none; margin-left: 22px; font-weight: 600; transition: 0.3s; }
-    .nav-links a:hover { color: #38bdf8; }
 
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+    }
+
+    .nav-links a {
+      color: var(--text-muted);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.95rem;
+      transition: color 0.2s ease;
+    }
+
+    .nav-links a:hover {
+      color: var(--primary);
+    }
+
+    .menu-btn {
+      display: none;
+      background: #1e293b;
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      color: #f8fafc;
+      font-size: 1.3rem;
+      padding: 6px 12px;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+
+    /* Hero Section */
     header {
-      background: linear-gradient(135deg, rgba(37, 99, 235, 0.25), rgba(147, 51, 234, 0.25), rgba(236, 72, 153, 0.2));
-      padding: 90px 20px; text-align: center; border-bottom: 1px solid rgba(168, 85, 247, 0.3);
+      background: radial-gradient(ellipse at top, #1e1b4b 0%, #0f172a 55%, #090d16 100%);
+      padding: 75px 20px 80px;
+      text-align: center;
+      border-bottom: 1px solid rgba(168, 85, 247, 0.25);
     }
-    .pill {
-      display: inline-block; padding: 6px 18px; border-radius: 50px;
-      background: rgba(56, 189, 248, 0.15); border: 1px solid #38bdf8;
-      color: #38bdf8; font-size: 0.9rem; font-weight: 600; margin-bottom: 18px;
-    }
-    header h1 {
-      font-size: 3.4rem; font-weight: 900; margin-bottom: 15px;
-      background: linear-gradient(90deg, #ffffff, #38bdf8, #c084fc);
-      -webkit-background-clip: text; -webkit-text-fill-color: transparent;
-    }
-    header p { font-size: 1.2rem; color: #e2e8f0; max-width: 750px; margin: 0 auto 30px; }
-    .btn-group { display: flex; justify-content: center; gap: 15px; flex-wrap: wrap; }
-    .btn-primary {
-      background: linear-gradient(90deg, #10b981, #059669); color: #fff;
-      padding: 14px 32px; border-radius: 50px; text-decoration: none;
-      font-weight: 700; box-shadow: 0 8px 25px rgba(16, 185, 129, 0.4); transition: 0.3s;
-    }
-    .btn-primary:hover { transform: translateY(-3px) scale(1.03); }
-    .btn-secondary {
-      background: linear-gradient(90deg, #6366f1, #a855f7); color: #fff;
-      padding: 14px 32px; border-radius: 50px; text-decoration: none;
-      font-weight: 700; box-shadow: 0 8px 25px rgba(168, 85, 247, 0.4); transition: 0.3s;
-    }
-    .btn-secondary:hover { transform: translateY(-3px) scale(1.03); }
 
-    .container { max-width: 1150px; margin: 60px auto; padding: 0 20px; }
+    .pill {
+      display: inline-block;
+      padding: 6px 16px;
+      border-radius: 50px;
+      background: rgba(56, 189, 248, 0.12);
+      border: 1px solid rgba(56, 189, 248, 0.45);
+      color: #7dd3fc;
+      font-size: 0.88rem;
+      font-weight: 600;
+      margin-bottom: 18px;
+    }
+
+    header h1 {
+      font-size: clamp(2.1rem, 5vw, 3.4rem);
+      font-weight: 900;
+      line-height: 1.15;
+      margin-bottom: 16px;
+      background: linear-gradient(90deg, #ffffff, #38bdf8, #c084fc);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    header p {
+      font-size: clamp(1rem, 2.2vw, 1.18rem);
+      color: #e2e8f0;
+      max-width: 740px;
+      margin: 0 auto 30px;
+    }
+
+    .btn-group {
+      display: flex;
+      justify-content: center;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    .btn-primary, .btn-secondary, .btn-outline {
+      padding: 13px 28px;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.98rem;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      transition: transform 0.2s ease, opacity 0.2s ease;
+      cursor: pointer;
+      border: none;
+    }
+
+    .btn-primary {
+      background: linear-gradient(90deg, #10b981, #059669);
+      color: #ffffff;
+    }
+
+    .btn-secondary {
+      background: linear-gradient(90deg, #6366f1, #9333ea);
+      color: #ffffff;
+    }
+
+    .btn-outline {
+      background: rgba(56, 189, 248, 0.1);
+      border: 1px solid rgba(56, 189, 248, 0.45);
+      color: #38bdf8;
+      width: 100%;
+      margin-top: 18px;
+      padding: 11px 20px;
+    }
+
+    .btn-primary:hover, .btn-secondary:hover, .btn-outline:hover {
+      transform: translateY(-2px);
+      opacity: 0.95;
+    }
+
+    /* Main Layout */
+    .container {
+      max-width: 1140px;
+      margin: 0 auto;
+      padding: 55px 20px;
+    }
+
     .section-title {
-      text-align: center; font-size: 2.3rem; font-weight: 800; margin-bottom: 40px;
-      background: linear-gradient(90deg, #38bdf8, #f472b6);
-      -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+      text-align: center;
+      font-size: clamp(1.7rem, 3.5vw, 2.25rem);
+      font-weight: 800;
+      margin-bottom: 12px;
+      background: linear-gradient(90deg, #38bdf8, #c084fc);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
     }
-    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(310px, 1fr)); gap: 28px; }
+
+    .section-sub {
+      text-align: center;
+      color: #94a3b8;
+      max-width: 650px;
+      margin: 0 auto 38px;
+      font-size: 0.98rem;
+    }
+
+    /* USP Strip */
+    .usp-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 18px;
+      margin-bottom: 65px;
+    }
+
+    .usp-item {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: 16px;
+      padding: 20px;
+      text-align: center;
+    }
+
+    .usp-item strong {
+      display: block;
+      color: #ffffff;
+      font-size: 1.05rem;
+      margin: 6px 0 4px;
+    }
+
+    .usp-item span {
+      color: #94a3b8;
+      font-size: 0.88rem;
+    }
+
+    /* Cards Grid */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(295px, 1fr));
+      gap: 24px;
+    }
+
     .card {
-      background: rgba(30, 41, 59, 0.65); backdrop-filter: blur(10px);
-      padding: 30px; border-radius: 20px; border: 1px solid rgba(255, 255, 255, 0.1);
-      transition: 0.35s; position: relative; overflow: hidden;
+      background-color: var(--bg-card);
+      padding: 28px;
+      border-radius: 18px;
+      border: 1px solid var(--border-subtle);
+      transition: transform 0.2s ease, border-color 0.2s ease, background-color 0.2s ease;
+      position: relative;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
     }
-    .card:hover { transform: translateY(-8px); box-shadow: 0 15px 35px rgba(56, 189, 248, 0.25); border-color: #38bdf8; }
+
+    .card:hover {
+      transform: translateY(-4px);
+      background-color: var(--bg-card-hover);
+      border-color: rgba(56, 189, 248, 0.5);
+    }
+
     .card-blue { border-top: 4px solid #38bdf8; }
     .card-purple { border-top: 4px solid #a855f7; }
     .card-pink { border-top: 4px solid #ec4899; }
-    .card h3 { font-size: 1.45rem; margin-bottom: 12px; color: #ffffff; }
-    .card p { color: #cbd5e1; font-size: 1rem; }
+    .card-green { border-top: 4px solid #10b981; }
 
-    .badges { display: flex; justify-content: center; flex-wrap: wrap; gap: 10px; margin-top: 25px; }
+    .card h3 {
+      font-size: 1.32rem;
+      margin-bottom: 10px;
+      color: #ffffff;
+    }
+
+    .card p {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+    }
+
+    .feature-list {
+      list-style: none;
+      margin-top: 14px;
+      text-align: left;
+    }
+
+    .feature-list li {
+      color: #cbd5e1;
+      font-size: 0.9rem;
+      padding: 5px 0;
+      border-bottom: 1px solid rgba(148, 163, 184, 0.1);
+    }
+
+    .feature-list li:last-child {
+      border-bottom: none;
+    }
+
+    .badges {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 9px;
+      margin-top: 22px;
+    }
+
     .badge {
-      padding: 8px 18px; border-radius: 50px; font-weight: 700; font-size: 0.9rem;
-      background: linear-gradient(135deg, rgba(56, 189, 248, 0.2), rgba(168, 85, 247, 0.2));
-      border: 1px solid rgba(56, 189, 248, 0.5); color: #7dd3fc;
+      padding: 6px 15px;
+      border-radius: 50px;
+      font-weight: 600;
+      font-size: 0.85rem;
+      background: rgba(56, 189, 248, 0.12);
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      color: #7dd3fc;
     }
 
     .price {
-      font-size: 2.2rem; font-weight: 900; margin: 15px 0;
-      background: linear-gradient(90deg, #34d399, #38bdf8);
-      -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+      font-size: 2rem;
+      font-weight: 900;
+      margin: 12px 0;
+      color: #34d399;
     }
+
+    .price span {
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: #94a3b8;
+    }
+
     .popular-tag {
-      position: absolute; top: 15px; right: -30px; background: linear-gradient(90deg, #f59e0b, #ef4444);
-      color: #fff; font-size: 0.75rem; font-weight: 800; padding: 5px 35px; transform: rotate(45deg);
+      position: absolute;
+      top: 14px;
+      right: -32px;
+      background: linear-gradient(90deg, #f59e0b, #ef4444);
+      color: #fff;
+      font-size: 0.72rem;
+      font-weight: 800;
+      padding: 4px 36px;
+      transform: rotate(45deg);
     }
 
-    .contact-box {
-      background: linear-gradient(135deg, rgba(30, 58, 138, 0.5), rgba(88, 28, 135, 0.5));
-      border: 1px solid rgba(192, 132, 252, 0.4); border-radius: 24px; padding: 40px 25px; text-align: center;
+    /* Contact & Quick Inquiry Box */
+    .contact-wrapper {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 24px;
+      background: linear-gradient(135deg, #131c31, #191636);
+      border: 1px solid rgba(168, 85, 247, 0.35);
+      border-radius: 22px;
+      padding: 32px 26px;
     }
-    .contact-link { color: #38bdf8; text-decoration: none; font-weight: 700; font-size: 1.15rem; }
-    .contact-link:hover { text-decoration: underline; color: #f472b6; }
 
+    .contact-info h3 {
+      font-size: 1.4rem;
+      margin-bottom: 14px;
+      color: #ffffff;
+    }
+
+    .contact-info p {
+      margin-bottom: 12px;
+      color: #e2e8f0;
+      font-size: 0.98rem;
+    }
+
+    .contact-link {
+      color: #38bdf8;
+      text-decoration: none;
+      font-weight: 700;
+    }
+
+    .contact-link:hover {
+      text-decoration: underline;
+    }
+
+    .inquiry-form {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .inquiry-form input,
+    .inquiry-form select {
+      width: 100%;
+      padding: 12px 14px;
+      border-radius: 10px;
+      border: 1px solid rgba(148, 163, 184, 0.3);
+      background: #090d16;
+      color: #f8fafc;
+      font-size: 0.95rem;
+      outline: none;
+    }
+
+    .inquiry-form input:focus,
+    .inquiry-form select:focus {
+      border-color: #38bdf8;
+    }
+
+    /* Floating WhatsApp Button */
     .float-wa {
-      position: fixed; bottom: 25px; right: 25px; background: #25d366; color: #fff;
-      padding: 14px 22px; border-radius: 50px; font-weight: 800; text-decoration: none;
-      box-shadow: 0 8px 25px rgba(37, 211, 102, 0.5); z-index: 999; transition: 0.3s;
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background: #16a34a;
+      color: #ffffff;
+      padding: 12px 20px;
+      border-radius: 50px;
+      font-weight: 700;
+      font-size: 0.95rem;
+      text-decoration: none;
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.45);
+      z-index: 999;
+      transition: transform 0.2s ease;
     }
-    .float-wa:hover { transform: scale(1.08); }
+
+    .float-wa:hover {
+      transform: scale(1.05);
+    }
 
     footer {
-      background: #020617; text-align: center; padding: 30px 20px; margin-top: 70px;
-      border-top: 1px solid rgba(56, 189, 248, 0.2); color: #94a3b8;
+      background: #05080f;
+      text-align: center;
+      padding: 28px 20px;
+      margin-top: 50px;
+      border-top: 1px solid rgba(56, 189, 248, 0.18);
+      color: #94a3b8;
+      font-size: 0.92rem;
+    }
+
+    /* Mobile Responsive Rules */
+    @media (max-width: 768px) {
+      nav {
+        padding: 14px 5%;
+        flex-wrap: wrap;
+      }
+
+      .menu-btn {
+        display: block;
+      }
+
+      .nav-links {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 14px;
+        padding-top: 15px;
+        margin-top: 12px;
+        border-top: 1px solid var(--border-subtle);
+      }
+
+      .nav-links.active {
+        display: flex;
+      }
+
+      header {
+        padding: 55px 16px 60px;
+      }
+
+      .container {
+        padding: 40px 16px;
+      }
+
+      .float-wa {
+        bottom: 15px;
+        right: 15px;
+        padding: 11px 16px;
+        font-size: 0.88rem;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      * {
+        transition: none !important;
+        scroll-behavior: auto !important;
+      }
     }
   </style>
 </head>
 <body>
 
   <nav>
-    <div class="logo">JP Software Solution</div>
-    <div class="nav-links">
+    <a href="#" class="logo">JP Software Solution</a>
+    <button class="menu-btn" id="menuBtn" aria-label="Toggle Menu">☰</button>
+    <div class="nav-links" id="navLinks">
       <a href="#about">About</a>
-      <a href="#projects">Projects</a>
+      <a href="#projects">Software</a>
       <a href="#pricing">Pricing</a>
       <a href="#contact">Contact</a>
     </div>
   </nav>
 
   <header>
-    <div class="pill">🚀 Offline-First Desktop and Cloud Billing Systems</div>
+    <div class="pill">⚡ 100% Offline Desktop &amp; Cloud-Backup Software</div>
     <h1>JP Software Solution</h1>
-    <p>Founded by <strong>Jitendra Patidar Dev</strong> — Building High-Speed Offline Billing, Inventory, GST Invoicing and Automated Google Drive Backup Software Built for Real Businesses.</p>
+    <p>Founded by <strong>Jitendra Patidar Dev</strong> — Fast, secure offline billing software, customer Google Drive database backup, and school marksheet systems built for Indian businesses.</p>
     <div class="btn-group">
-      <a href="https://wa.me." target="_blank" class="btn-primary">💬 Chat on WhatsApp</a>
-      <a href="#projects" class="btn-secondary">Explore My Work</a>
+      <a href="https://wa.me/917247489015?text=Hello%20Jitendra%2C%20I%20visited%20JP%20Software%20Solution%20and%20want%20a%20free%20software%20demo." target="_blank" rel="noopener" class="btn-primary">💬 Book Free Demo on WhatsApp</a>
+      <a href="#projects" class="btn-secondary">Explore Software</a>
     </div>
   </header>
 
-  <div class="container" id="about">
-    <h2 class="section-title">About Jitendra Patidar Dev</h2>
-    <div class="card card-purple" style="text-align: center;">
-      <p style="font-size: 1.15rem; color: #e2e8f0; max-width: 850px; margin: 0 auto;">
-        Hi! I am <strong>Jitendra Patidar</strong>, a BCA Final Year Student and Founder of <strong>JP Software Solution</strong> based in Mandsaur, Madhya Pradesh. 
-        I understand real shop workflows and build lightning-fast <strong>100% offline desktop software</strong> with instant PDF bill generation and automatic cloud backup—so businesses never lose a single rupee of data.
-      </p>
-      <div class="badges">
-        <span class="badge">HTML5 + CSS3</span>
-        <span class="badge">JavaScript (ES6+)</span>
-        <span class="badge">ElectronJS</span>
-        <span class="badge">Node.js</span>
-        <span class="badge">SQLite3 + NeDB</span>
-        <span class="badge">Google Drive API</span>
-        <span class="badge">AES-256 Encryption</span>
+  <main class="container">
+
+    <!-- Key Highlights Strip -->
+    <div class="usp-grid">
+      <div class="usp-item">
+        <div>⚡</div>
+        <strong>Works Without Internet</strong>
+        <span>Zero lag at the billing counter even when Wi-Fi is down.</span>
+      </div>
+      <div class="usp-item">
+        <div>☁️</div>
+        <strong>Your Own Google Drive Backup</strong>
+        <span>Connect your Gmail in Settings to safely back up your DB file.</span>
+      </div>
+      <div class="usp-item">
+        <div>🧾</div>
+        <strong>Custom Bill &amp; PDF Format</strong>
+        <span>Tailored GST Tax Invoice, Estimate &amp; A4 Print layouts.</span>
+      </div>
+      <div class="usp-item">
+        <div>💰</div>
+        <strong>No Monthly Server Fees</strong>
+        <span>Affordable one-time setup with direct developer support.</span>
       </div>
     </div>
 
-    <h2 class="section-title" id="projects" style="margin-top: 70px;">Featured Software Projects</h2>
-    <div class="grid">
-      <div class="card card-blue">
-        <h3>🧾 Shri Balaji Billing System</h3>
-        <p>Actively running in live retail and service shops. Features custom bill templates, instant PDF generation, and rock-solid local database storage.</p>
+    <!-- About Section -->
+    <section id="about">
+      <h2 class="section-title">About Jitendra Patidar Dev</h2>
+      <p class="section-sub">Practical, shop-tested software engineered for speed, data safety, and ease of use.</p>
+      <div class="card card-purple" style="text-align: center;">
+        <p style="font-size: 1.06rem; color: #e2e8f0; max-width: 840px; margin: 0 auto;">
+          Hi! I am <strong>Jitendra Patidar</strong>, Software Developer and Founder of <strong>JP Software Solution</strong> based in Mandsaur, Madhya Pradesh. 
+          I build lightweight, high-speed <strong>offline desktop applications</strong> that run smoothly on any Windows PC or laptop—complete with instant A4 PDF generation, Admin PIN security, and one-click Google Drive database backup.
+        </p>
+        <div class="badges">
+          <span class="badge">ElectronJS Desktop</span>
+          <span class="badge">Node.js</span>
+          <span class="badge">SQLite3 &amp; NeDB</span>
+          <span class="badge">HTML5 / CSS3 / JS</span>
+          <span class="badge">Google Drive API</span>
+          <span class="badge">AES-256 Security</span>
+        </div>
       </div>
-      <div class="card card-purple">
-        <h3>☁️ Auto Google Drive Sync</h3>
-        <p>Smart background engine that detects internet connection and automatically uploads zipped databases + combined PDF bills to the shopkeeper's Google Drive.</p>
-      </div>
-      <div class="card card-pink">
-        <h3>🔒 GST and Encrypted Vault Pro</h3>
-        <p>Multi-mode GST, Non-GST and Estimate billing system equipped with Role-Based Admin Locks and self-destructing encrypted USB backup vaults.</p>
-      </div>
-    </div>
+    </section>
 
-    <h2 class="section-title" id="pricing" style="margin-top: 70px;">Affordable Software Plans</h2>
-    <div class="grid">
-      <div class="card card-blue">
-        <h3>Basic Retail Plan</h3>
-        <div class="price">₹2000 <span style="font-size: 0.95rem; -webkit-text-fill-color: #94a3b8;">+ ₹500/yr AMC</span></div>
-        <p>High-speed offline billing, customer records, and custom PDF bill printing for small shops.</p>
-      </div>
-      <div class="card card-purple" style="border: 2px solid #a855f7;">
-        <div class="popular-tag">BESTSELLER</div>
-        <h3>Standard Business Plan</h3>
-        <div class="price">₹3500 <span style="font-size: 0.95rem; -webkit-text-fill-color: #94a3b8;">+ ₹700/yr AMC</span></div>
-        <p>All Basic features + Stock/Inventory management, Udhar Khata, and Automated Google Drive Backup.</p>
-      </div>
-      <div class="card card-pink">
-        <h3>Custom Pro Enterprise</h3>
-        <div class="price">₹5000 <span style="font-size: 0.95rem; -webkit-text-fill-color: #94a3b8;">+ ₹1200/yr AMC</span></div>
-        <p>100% custom workflows, GST tax reports, staff password locks, and encrypted backup vaults.</p>
-      </div>
-    </div>
+    <!-- Projects Showcase -->
+    <section id="projects" style="margin-top: 68px;">
+      <h2 class="section-title">Our Software Solutions</h2>
+      <p class="section-sub">Ready-to-deploy and customizable desktop systems for shops and schools.</p>
+      <div class="grid">
+        <div class="card card-blue">
+          <div>
+            <h3>🧾 Offline GST &amp; Estimate Billing</h3>
+            <p>Built for hardware, retail, building material, and service shops with instant bill printing.</p>
+            <ul class="feature-list">
+              <li>✓ 1-Click GST Tax Invoice &amp; Estimate (Kachha Bill) switch</li>
+              <li>✓ Smart product search with auto HSN &amp; rate fill</li>
+              <li>✓ Customer Udhar Khata, Ledger &amp; Admin PIN lock</li>
+            </ul>
+          </div>
+          <a href="https://wa.me/917247489015?text=Hi%2C%20I%20want%20details%20about%20Offline%20GST%20%26%20Estimate%20Billing%20Software." target="_blank" rel="noopener" class="btn-outline">Request Billing Demo →</a>
+        </div>
 
-    <h2 class="section-title" id="contact" style="margin-top: 70px;">Start Your Custom Software Today</h2>
-    <div class="contact-box">
-      <p style="font-size: 1.2rem; margin-bottom: 15px;">📍 <strong>Location:</strong> Mandsaur, Madhya Pradesh, India</p>
-      <p style="margin-bottom: 12px;">📱 <strong>WhatsApp / Direct Call:</strong> <a href="https://wa.me" target="_blank" class="contact-link">+91 7247489015</a></p>
-      <p style="margin-bottom: 12px;">📧 <strong>Email:</strong> <a href="mailto:jitendrapatidar36920@gmail.com" class="contact-link">jitendrapatidar36920@gmail.com</a></p>
-    </div>
-  </div>
+        <div class="card card-purple">
+          <div>
+            <h3>☁️ Google Drive DB Backup System</h3>
+            <p>Integrated directly inside software Settings so shopkeepers never lose their accounting data.</p>
+            <ul class="feature-list">
+              <li>✓ Connect shopkeeper's own Gmail Drive in 1 click</li>
+              <li>✓ Safe SQLite/NeDB database backup &amp; easy restore</li>
+              <li>✓ Works offline daily; syncs when internet connects</li>
+            </ul>
+          </div>
+          <a href="https://wa.me/917247489015?text=Hi%2C%20I%20want%20to%20know%20more%20about%20Google%20Drive%20Backup%20in%20your%20software." target="_blank" rel="noopener" class="btn-outline">Ask About Drive Sync →</a>
+        </div>
 
-  <a href="https://wa.me." target="_blank" class="float-wa">💬 WhatsApp Me</a>
+        <div class="card card-green">
+          <div>
+            <h3>🎓 School Marksheet &amp; Paper Pro</h3>
+            <p>Complete MP Board (Nursery to 10th, Hindi &amp; English Medium) result and exam paper system.</p>
+            <ul class="feature-list">
+              <li>✓ 1-Click full-class colorful A4 marksheet PDF</li>
+              <li>✓ Auto percentage, grade, division &amp; class rank</li>
+              <li>✓ AES-256 encrypted student records &amp; exam papers</li>
+            </ul>
+          </div>
+          <a href="https://wa.me/917247489015?text=Hi%2C%20I%20am%20interested%20in%20School%20Marksheet%20%26%20Exam%20Paper%20Software." target="_blank" rel="noopener" class="btn-outline">Request School Demo →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing Plans -->
+    <section id="pricing" style="margin-top: 68px;">
+      <h2 class="section-title">Transparent Software Plans</h2>
+      <p class="section-sub">One-time installation with optional annual support &amp; updates.</p>
+      <div class="grid">
+        <div class="card card-blue">
+          <div>
+            <h3>Basic Retail Plan</h3>
+            <div class="price">₹3,000 <span>+ ₹1,000/yr AMC</span></div>
+            <p>Ideal for small retail &amp; general shops needing fast daily billing.</p>
+            <ul class="feature-list">
+              <li>✓ Fast offline billing &amp; customer records</li>
+              <li>✓ Custom shop header &amp; A4 PDF bill print</li>
+              <li>✓ Daily sales summary &amp; local backup</li>
+            </ul>
+          </div>
+          <a href="https://wa.me/917247489015?text=Hi%2C%20I%20want%20to%20book%20the%20Basic%20Retail%20Plan%20(%E2%82%B93%2C000)." target="_blank" rel="noopener" class="btn-outline">Choose Basic Plan</a>
+        </div>
+
+        <div class="card card-purple" style="border: 2px solid #a855f7;">
+          <div class="popular-tag">POPULAR</div>
+          <div>
+            <h3>Standard Business Plan</h3>
+            <div class="price">₹6,000 <span>+ ₹1,500/yr AMC</span></div>
+            <p>Best for hardware, medical, service centers &amp; growing traders.</p>
+            <ul class="feature-list">
+              <li>✓ All Basic features + GST &amp; Estimate modes</li>
+              <li>✓ Customer Udhar Khata &amp; Statement PDF</li>
+              <li>✓ Google Drive DB Backup &amp; Admin PIN lock</li>
+            </ul>
+          </div>
+          <a href="https://wa.me/917247489015?text=Hi%2C%20I%20want%20to%20book%20the%20Standard%20Business%20Plan%20(%E2%82%B96%2C000)." target="_blank" rel="noopener" class="btn-primary" style="width: 100%; margin-top: 18px;">Choose Standard Plan</a>
+        </div>
+
+        <div class="card card-pink">
+          <div>
+            <h3>Custom Pro Enterprise</h3>
+            <div class="price">₹10,000+ <span>+ ₹2,500/yr AMC</span></div>
+            <p>100% custom workflow built specifically around your business.</p>
+            <ul class="feature-list">
+              <li>✓ Custom invoice design &amp; multi-user PIN roles</li>
+              <li>✓ Stock/Inventory &amp; HSN-wise tax reports</li>
+              <li>✓ Priority setup, training &amp; custom modules</li>
+            </ul>
+          </div>
+          <a href="https://wa.me/917247489015?text=Hi%2C%20I%20want%20a%20quote%20for%20the%20Custom%20Pro%20Enterprise%20software." target="_blank" rel="noopener" class="btn-outline">Discuss Custom Project</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" style="margin-top: 68px;">
+      <h2 class="section-title">Get Your Custom Software</h2>
+      <p class="section-sub">Message directly on WhatsApp or send your requirement below.</p>
+      <div class="contact-wrapper">
+        <div class="contact-info">
+          <h3>JP Software Solution</h3>
+          <p>📍 <strong>Location:</strong> Mandsaur, Madhya Pradesh, India</p>
+          <p>📱 <strong>WhatsApp / Call:</strong> <a href="https://wa.me/917247489015" target="_blank" rel="noopener" class="contact-link">+91 7247489015</a></p>
+          <p>📧 <strong>Email:</strong> <a href="mailto:jitendrapatidar36920@gmail.com" class="contact-link">jitendrapatidar36920@gmail.com</a></p>
+          <p>💻 <strong>GitHub:</strong> <a href="https://github.com/jitendrapatidardev" target="_blank" rel="noopener" class="contact-link">github.com/jitendrapatidardev</a></p>
+        </div>
+
+        <form class="inquiry-form" id="waForm">
+          <input type="text" id="custName" placeholder="Your Name / Shop or School Name" required />
+          <select id="softType">
+            <option value="Offline GST & Estimate Billing Software">Offline GST &amp; Estimate Billing Software</option>
+            <option value="School Marksheet & Exam Paper System">School Marksheet &amp; Exam Paper System</option>
+            <option value="Custom Desktop Software">Custom Desktop Software</option>
+          </select>
+          <input type="text" id="custCity" placeholder="Your City / Village (e.g., Mandsaur)" />
+          <button type="submit" class="btn-primary" style="width: 100%;">Send Inquiry on WhatsApp →</button>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <a href="https://wa.me/917247489015?text=Hello%20JP%20Software%20Solution%2C%20I%20have%20a%20query%20regarding%20software." target="_blank" rel="noopener" class="float-wa">💬 WhatsApp</a>
 
   <footer>
-    <p>© 2026 <strong>JP Software Solution</strong> | Crafted with ❤️ by <strong>Jitendra Patidar Dev</strong>. All Rights Reserved.</p>
+    <p>© 2026 <strong>JP Software Solution</strong> | Developed by <strong>Jitendra Patidar Dev</strong>. All Rights Reserved.</p>
   </footer>
+
+  <!-- Minimal Vanilla JS (Zero dependencies, < 1KB) -->
+  <script>
+    const menuBtn = document.getElementById('menuBtn');
+    const navLinks = document.getElementById('navLinks');
+
+    menuBtn.addEventListener('click', () => {
+      navLinks.classList.toggle('active');
+    });
+
+    navLinks.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => navLinks.classList.remove('active'));
+    });
+
+    document.getElementById('waForm').addEventListener('submit', function (e) {
+      e.preventDefault();
+      const name = document.getElementById('custName').value.trim();
+      const type = document.getElementById('softType').value;
+      const city = document.getElementById('custCity').value.trim() || 'Not specified';
+      const msg = `Hello Jitendra,
+Name/Business: ${name}
+Interested In: ${type}
+Location: ${city}
+Please share demo details.`;
+      window.open('https://wa.me/917247489015?text=' + encodeURIComponent(msg), '_blank', 'noopener');
+    });
+  </script>
 
 </body>
 </html>
