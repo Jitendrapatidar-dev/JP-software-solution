@@ -4,14 +4,14 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>JP Software Solution | Jitendra Patidar - Custom Offline Billing Software</title>
-  <meta name="description" content="JP Software Solution founded by Jitendra Patidar — Fast and secure custom offline billing software, customer management, payment management system, and Google Drive database backup in Mandsaur, MP." />
-  <meta name="keywords" content="JP Software Solution, Jitendra Patidar, Offline Billing Software Mandsaur, Custom Shop Billing Software, Customer Management, Payment Management System, Google Drive Database Backup" />
+  <meta name="description" content="JP Software Solution founded by Jitendra Patidar — Fast, dependable custom offline billing software, customer passbook ledgers, stock management, and scheduled Google Drive database backup in Mandsaur, MP." />
+  <meta name="keywords" content="JP Software Solution, Jitendra Patidar, Offline Billing Software Mandsaur, Custom Shop Billing Software, Automobile Billing Software, Hardware GST Billing, Stock Manager, Customer Passbook Ledger, Google Drive Database Backup" />
   <meta name="author" content="Jitendra Patidar" />
   <link rel="canonical" href="https://jitendrapatidardev.github.io/jp-software-solution/" />
 
   <!-- Open Graph for Social & WhatsApp Sharing -->
   <meta property="og:title" content="JP Software Solution | Founded by Jitendra Patidar" />
-  <meta property="og:description" content="Fast and secure custom offline billing software, customer management, payment management system, and multi-year Google Drive database backup." />
+  <meta property="og:description" content="Custom offline desktop billing software, customer passbook ledgers, stock management, and scheduled Google Drive backup built for shops and businesses." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://jitendrapatidardev.github.io/jp-software-solution/" />
 
@@ -35,32 +35,62 @@
       "addressRegion": "Madhya Pradesh",
       "addressCountry": "IN"
     },
-    "description": "Custom offline desktop billing software, customer management, payment management system, and Google Drive database backup built for shops and businesses."
+    "description": "Custom offline desktop billing software, customer passbook ledger, stock manager, and scheduled Google Drive database backup built for local shops and businesses."
   }
   </script>
 
   <style>
+    /* ============================================================
+       JP SOFTWARE SOLUTION — EDITORIAL CHARCOAL, TEAL & AMBER THEME
+       Performance-tuned: Zero blur filters, zero hidden sections,
+       GPU transform/opacity micro-animations only.
+       ============================================================ */
     :root {
-      --bg-main: #050914;
-      --bg-surface: #0b1224;
-      --bg-card: #0f1930;
-      --bg-card-hover: #152342;
-      --cyan: #22d3ee;
-      --blue: #3b82f6;
-      --indigo: #818cf8;
-      --emerald: #10b981;
-      --amber: #f59e0b;
-      --text-primary: #f8fafc;
-      --text-secondary: #cbd5e1;
-      --text-muted: #94a3b8;
-      --border-light: rgba(56, 189, 248, 0.2);
+      --ink-dark: #0B1220;
+      --slate-dark: #0F172A;
+      --slate-mid: #1E293B;
+      --surface-white: #FFFFFF;
+      --surface-soft: #F6F8FB;
+      --surface-mist: #EFF3F8;
+      --border-light: #E2E8F0;
+      --border-dark: rgba(148, 163, 184, 0.22);
+
+      --teal-deep: #0F766E;
+      --teal: #0D9488;
+      --teal-bright: #14B8A6;
+      --teal-glow: #2DD4BF;
+      --teal-soft: #CCFBF1;
+      --teal-tint: #F0FDFA;
+
+      --amber-deep: #B45309;
+      --amber: #D97706;
+      --amber-bright: #F59E0B;
+      --amber-soft: #FEF3C7;
+
+      --emerald: #059669;
+      --emerald-bright: #10B981;
+      --emerald-soft: #D1FAE5;
+
+      --text-main: #0F172A;
+      --text-body: #475569;
+      --text-muted: #64748B;
+      --text-on-dark: #F8FAFC;
+      --text-on-dark-muted: #CBD5E1;
+
+      --shadow-sm: 0 2px 10px rgba(15, 23, 42, 0.05);
+      --shadow-md: 0 12px 30px rgba(15, 23, 42, 0.08);
+      --shadow-lg: 0 20px 48px rgba(15, 23, 42, 0.14);
+      --shadow-dark: 0 22px 48px rgba(2, 6, 23, 0.45);
+      --radius-sm: 10px;
+      --radius-md: 16px;
+      --radius-lg: 22px;
     }
 
     * {
       margin: 0;
       padding: 0;
       box-sizing: border-box;
-      font-family: 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif;
+      font-family: 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, Roboto, 'Helvetica Neue', Arial, sans-serif;
     }
 
     html {
@@ -68,24 +98,61 @@
     }
 
     body {
-      background-color: var(--bg-main);
-      color: var(--text-primary);
-      line-height: 1.65;
+      background-color: var(--surface-soft);
+      color: var(--text-main);
+      line-height: 1.62;
       overflow-x: hidden;
       -webkit-font-smoothing: antialiased;
     }
 
-    /* Zero-Lag Sticky Navigation */
-    nav {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      padding: 14px 7%;
-      background-color: rgba(5, 9, 20, 0.97);
+    a {
+      color: inherit;
+    }
+
+    button {
+      font-family: inherit;
+    }
+
+    .tabular {
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* GPU Scroll Progress Bar (transform only, zero reflow) */
+    .scroll-progress {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 3px;
+      background: linear-gradient(90deg, var(--teal-bright), var(--amber-bright));
+      transform-origin: 0% 50%;
+      transform: scaleX(0);
+      z-index: 1001;
+      pointer-events: none;
+    }
+
+    /* Sticky Opaque Navbar (No heavy backdrop-filter) */
+    .site-nav {
+      background-color: #0B1220;
+      border-bottom: 1px solid rgba(148, 163, 184, 0.16);
       position: sticky;
       top: 0;
       z-index: 100;
-      border-bottom: 1px solid rgba(34, 211, 238, 0.22);
+      transition: box-shadow 0.25s ease;
+    }
+
+    .site-nav.scrolled {
+      box-shadow: 0 8px 24px rgba(2, 6, 23, 0.36);
+    }
+
+    .nav-inner {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 13px 22px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
     }
 
     .brand {
@@ -95,536 +162,1847 @@
       text-decoration: none;
     }
 
-    .brand-icon {
+    .brand-mark {
       width: 38px;
       height: 38px;
       flex-shrink: 0;
+      transition: transform 0.25s ease;
     }
 
-    .brand-text {
-      font-size: 1.38rem;
+    .brand:hover .brand-mark {
+      transform: rotate(-5deg) scale(1.05);
+    }
+
+    .brand-name {
+      font-size: 1.2rem;
       font-weight: 800;
-      letter-spacing: -0.3px;
-      background: linear-gradient(90deg, #22d3ee, #60a5fa, #a78bfa);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
+      letter-spacing: -0.02em;
+      color: #FFFFFF;
+      line-height: 1.1;
+    }
+
+    .brand-name span {
+      color: var(--teal-glow);
     }
 
     .nav-links {
       display: flex;
       align-items: center;
-      gap: 26px;
+      gap: 22px;
     }
 
     .nav-links a {
-      color: var(--text-secondary);
+      color: #CBD5E1;
       text-decoration: none;
+      font-size: 0.91rem;
       font-weight: 600;
-      font-size: 0.95rem;
+      padding: 6px 0;
+      position: relative;
       transition: color 0.2s ease;
     }
 
-    .nav-links a:hover {
-      color: var(--cyan);
+    .nav-links a::after {
+      content: '';
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      height: 2px;
+      border-radius: 2px;
+      background: linear-gradient(90deg, var(--teal-glow), var(--amber-bright));
+      transform: scaleX(0);
+      transform-origin: left center;
+      transition: transform 0.25s ease;
+    }
+
+    .nav-links a:hover,
+    .nav-links a.active {
+      color: #FFFFFF;
+    }
+
+    .nav-links a:hover::after,
+    .nav-links a.active::after {
+      transform: scaleX(1);
+    }
+
+    .nav-links a.nav-cta {
+      background: var(--teal);
+      color: #FFFFFF;
+      padding: 8px 18px;
+      border-radius: 999px;
+      font-weight: 700;
+      transition: transform 0.2s ease, background-color 0.2s ease;
+    }
+
+    .nav-links a.nav-cta::after {
+      display: none;
+    }
+
+    .nav-links a.nav-cta:hover {
+      background: var(--teal-bright);
+      transform: translateY(-1px);
     }
 
     .menu-btn {
       display: none;
-      background: #0f1930;
-      border: 1px solid rgba(34, 211, 238, 0.35);
-      color: var(--text-primary);
-      font-size: 1.25rem;
-      padding: 6px 12px;
-      border-radius: 8px;
+      background: #162033;
+      border: 1px solid rgba(148, 163, 184, 0.28);
+      color: #F8FAFC;
+      width: 40px;
+      height: 40px;
+      border-radius: 10px;
+      font-size: 1.2rem;
       cursor: pointer;
+      align-items: center;
+      justify-content: center;
     }
 
-    /* Hero Section */
-    header {
-      background: radial-gradient(ellipse at top, #10254d 0%, #091329 52%, #050914 100%);
-      padding: 85px 20px 85px;
-      text-align: center;
-      border-bottom: 1px solid rgba(34, 211, 238, 0.2);
+    /* ============================================================
+       HERO SECTION — Deep Midnight Slate + Static Radial Glow + Dot Grid
+       ============================================================ */
+    .hero {
+      background-color: var(--ink-dark);
+      background-image:
+        radial-gradient(circle at 12% 18%, rgba(20, 184, 166, 0.20) 0%, rgba(20, 184, 166, 0) 44%),
+        radial-gradient(circle at 88% 76%, rgba(245, 158, 11, 0.14) 0%, rgba(245, 158, 11, 0) 42%),
+        radial-gradient(rgba(148, 163, 184, 0.12) 1px, transparent 1px);
+      background-size: auto, auto, 28px 28px;
+      color: var(--text-on-dark);
+      padding: 66px 22px 104px;
+      position: relative;
+      overflow: hidden;
     }
 
-    header h1 {
-      font-size: clamp(2.25rem, 5.2vw, 3.6rem);
+    .hero-inner {
+      max-width: 1180px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1.05fr 0.95fr;
+      align-items: center;
+      gap: 44px;
+    }
+
+    .hero-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(45, 212, 191, 0.34);
+      color: #99F6E4;
+      font-size: 0.77rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      margin-bottom: 18px;
+    }
+
+    .hero-eyebrow .dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--amber-bright);
+    }
+
+    .hero-copy h1 {
+      font-size: clamp(2.45rem, 5vw, 3.85rem);
       font-weight: 900;
-      line-height: 1.15;
+      line-height: 1.08;
+      letter-spacing: -0.03em;
       margin-bottom: 12px;
-      background: linear-gradient(90deg, #ffffff 10%, #38bdf8 55%, #a78bfa 100%);
+      color: #FFFFFF;
+    }
+
+    .hero-copy h1 span {
+      background: linear-gradient(95deg, #2DD4BF 0%, #99F6E4 45%, #FCD34D 100%);
       -webkit-background-clip: text;
       -webkit-text-fill-color: transparent;
     }
 
     .founder-line {
-      font-size: clamp(1.08rem, 2.4vw, 1.32rem);
+      font-size: clamp(1.1rem, 2vw, 1.32rem);
       font-weight: 700;
-      color: #38bdf8;
+      color: #FCD34D;
       margin-bottom: 16px;
-      letter-spacing: 0.2px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .founder-line::before {
+      content: '';
+      width: 26px;
+      height: 3px;
+      border-radius: 2px;
+      background: linear-gradient(90deg, var(--teal-glow), var(--amber-bright));
+      flex-shrink: 0;
     }
 
     .hero-desc {
-      font-size: clamp(1rem, 2.1vw, 1.15rem);
-      color: var(--text-secondary);
-      max-width: 730px;
-      margin: 0 auto 32px;
+      font-size: clamp(1rem, 1.65vw, 1.12rem);
+      color: var(--text-on-dark-muted);
+      max-width: 560px;
+      margin-bottom: 28px;
+      line-height: 1.68;
+    }
+
+    .hero-cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 18px;
+      margin-bottom: 26px;
     }
 
     .btn-explore {
-      background: linear-gradient(135deg, #06b6d4, #2563eb);
-      color: #ffffff;
-      padding: 14px 36px;
-      border-radius: 50px;
+      position: relative;
+      overflow: hidden;
+      background: linear-gradient(135deg, #0D9488 0%, #0F766E 100%);
+      color: #FFFFFF;
+      padding: 14px 32px;
+      border-radius: 999px;
       text-decoration: none;
       font-weight: 700;
       font-size: 1rem;
       display: inline-flex;
       align-items: center;
-      justify-content: center;
-      gap: 8px;
-      box-shadow: 0 8px 24px rgba(6, 182, 212, 0.28);
-      transition: transform 0.2s ease, box-shadow 0.2s ease;
+      gap: 9px;
+      border: 1px solid rgba(94, 234, 212, 0.42);
+      box-shadow: 0 12px 26px rgba(13, 148, 136, 0.34);
+      transition: transform 0.22s ease, background-color 0.22s ease, box-shadow 0.22s ease;
+    }
+
+    .btn-explore::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(115deg, transparent 25%, rgba(255, 255, 255, 0.24) 50%, transparent 75%);
+      transform: translateX(-120%);
+      transition: transform 0.6s ease;
+    }
+
+    .btn-explore:hover::after {
+      transform: translateX(120%);
     }
 
     .btn-explore:hover {
       transform: translateY(-2px);
-      box-shadow: 0 12px 28px rgba(6, 182, 212, 0.42);
+      background: linear-gradient(135deg, #14B8A6 0%, #0D9488 100%);
+      box-shadow: 0 16px 32px rgba(20, 184, 166, 0.42);
     }
 
-    .btn-primary, .btn-outline {
-      padding: 12px 24px;
-      border-radius: 50px;
-      text-decoration: none;
+    .btn-explore svg {
+      transition: transform 0.22s ease;
+    }
+
+    .btn-explore:hover svg {
+      transform: translateY(3px);
+    }
+
+    .hero-meta-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px 22px;
+      list-style: none;
+      font-size: 0.86rem;
+      color: #CBD5E1;
+    }
+
+    .hero-meta-list li {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+    }
+
+    .hero-meta-list svg {
+      color: var(--teal-glow);
+      flex-shrink: 0;
+    }
+
+    /* CSS Entrance (Starts visible, gentle upward glide — zero blank risk!) */
+    .enter-glide {
+      animation: glideUp 0.55s cubic-bezier(0.22, 1, 0.36, 1) both;
+    }
+    .enter-d1 { animation-delay: 0.06s; }
+    .enter-d2 { animation-delay: 0.14s; }
+
+    @keyframes glideUp {
+      from {
+        transform: translateY(16px);
+      }
+      to {
+        transform: translateY(0);
+      }
+    }
+
+    /* Interactive Hero Desktop App Mockup */
+    .hero-showcase {
+      position: relative;
+      padding: 10px 6px 14px;
+    }
+
+    @media (min-width: 960px) and (prefers-reduced-motion: no-preference) {
+      .mockup-shell {
+        animation: gentleFloat 6.5s ease-in-out infinite;
+      }
+    }
+
+    @keyframes gentleFloat {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-7px); }
+    }
+
+    .mockup-shell {
+      background: #FFFFFF;
+      color: var(--text-main);
+      border-radius: 18px;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      box-shadow: var(--shadow-dark);
+      overflow: hidden;
+    }
+
+    .mockup-titlebar {
+      background: #131D31;
+      color: #CBD5E1;
+      padding: 11px 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-bottom: 1px solid rgba(148, 163, 184, 0.18);
+    }
+
+    .win-dots {
+      display: flex;
+      gap: 6px;
+    }
+
+    .win-dots span {
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+    }
+    .wd-r { background: #F87171; }
+    .wd-y { background: #FBBF24; }
+    .wd-g { background: #34D399; }
+
+    .mockup-app-name {
+      font-size: 0.76rem;
       font-weight: 700;
-      font-size: 0.95rem;
+      color: #E2E8F0;
+      letter-spacing: 0.02em;
+    }
+
+    .mockup-body {
+      padding: 18px;
+    }
+
+    .mock-mode-tabs {
+      display: flex;
+      gap: 6px;
+      background: #F1F5F9;
+      padding: 4px;
+      border-radius: 10px;
+      margin-bottom: 14px;
+    }
+
+    .mock-tab-btn {
+      flex: 1;
+      border: none;
+      background: transparent;
+      color: #475569;
+      font-size: 0.76rem;
+      font-weight: 700;
+      padding: 7px 6px;
+      border-radius: 7px;
+      cursor: pointer;
+      transition: background-color 0.2s ease, color 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .mock-tab-btn.active {
+      background: #0F172A;
+      color: #FFFFFF;
+      box-shadow: 0 2px 6px rgba(15, 23, 42, 0.2);
+    }
+
+    .mock-tab-btn.active[data-mode="estimate"] {
+      background: var(--teal-deep);
+    }
+
+    .mock-tab-btn.active[data-mode="quotation"] {
+      background: var(--amber-deep);
+    }
+
+    .mock-content {
+      transition: opacity 0.18s ease, transform 0.18s ease;
+    }
+
+    .mock-content.switching {
+      opacity: 0.35;
+      transform: translateY(3px);
+    }
+
+    .mock-inv-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 12px;
+      border-radius: 10px;
+      background: #F8FAFC;
+      border: 1px solid var(--border-light);
+      margin-bottom: 12px;
+      font-size: 0.8rem;
+    }
+
+    .mock-inv-meta strong {
+      display: block;
+      color: var(--text-main);
+      font-size: 0.84rem;
+    }
+
+    .mock-inv-meta span {
+      color: var(--text-muted);
+      font-size: 0.73rem;
+    }
+
+    .mock-badge {
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 0.7rem;
+      font-weight: 700;
+      background: var(--teal-soft);
+      color: var(--teal-deep);
+      white-space: nowrap;
+    }
+
+    .mock-badge.amber {
+      background: var(--amber-soft);
+      color: var(--amber-deep);
+    }
+
+    .mock-badge.slate {
+      background: #E2E8F0;
+      color: #0F172A;
+    }
+
+    .mock-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-bottom: 12px;
+      font-size: 0.78rem;
+    }
+
+    .mock-table th {
+      text-align: left;
+      color: #64748B;
+      font-weight: 700;
+      padding: 5px 4px;
+      border-bottom: 1px solid var(--border-light);
+      font-size: 0.71rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+
+    .mock-table th.num,
+    .mock-table td.num {
+      text-align: right;
+    }
+
+    .mock-table td {
+      padding: 7px 4px;
+      border-bottom: 1px solid #F1F5F9;
+      color: #1E293B;
+    }
+
+    .mock-table tr:last-child td {
+      border-bottom: none;
+    }
+
+    .mock-summary {
+      background: linear-gradient(135deg, #0F172A 0%, #1E293B 100%);
+      color: #FFFFFF;
+      border-radius: 12px;
+      padding: 12px 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .mock-summary .label {
+      font-size: 0.74rem;
+      color: #CBD5E1;
+    }
+
+    .mock-summary .sub {
+      font-size: 0.71rem;
+      color: #5EEAD4;
+      margin-top: 2px;
+    }
+
+    .mock-summary .total {
+      font-size: 1.24rem;
+      font-weight: 800;
+      color: #FCD34D;
+    }
+
+    .mock-footer-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-top: 11px;
+      padding-top: 10px;
+      border-top: 1px dashed var(--border-light);
+      font-size: 0.72rem;
+      color: #475569;
+      font-weight: 600;
+    }
+
+    .online-dot {
+      display: inline-block;
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--emerald-bright);
+      margin-right: 5px;
+      vertical-align: middle;
+    }
+
+    .hero-chip {
+      position: absolute;
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 8px 13px;
+      border-radius: 12px;
+      font-size: 0.75rem;
+      font-weight: 700;
+      background: #FFFFFF;
+      color: #0F172A;
+      border: 1px solid var(--border-light);
+      box-shadow: 0 10px 24px rgba(2, 6, 23, 0.35);
+      white-space: nowrap;
+    }
+
+    .hero-chip svg {
+      color: var(--teal);
+      flex-shrink: 0;
+    }
+
+    .hero-chip.top-left {
+      top: -8px;
+      left: -14px;
+    }
+
+    .hero-chip.bottom-right {
+      bottom: -6px;
+      right: -10px;
+    }
+
+    .hero-chip.bottom-right svg {
+      color: var(--amber);
+    }
+
+    /* ============================================================
+       TRUST STRIP OVERLAPPING HERO
+       ============================================================ */
+    .trust-wrap {
+      max-width: 1180px;
+      margin: -54px auto 0;
+      padding: 0 22px;
+      position: relative;
+      z-index: 5;
+    }
+
+    .trust-card {
+      background: var(--surface-white);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-md);
+      overflow: hidden;
+    }
+
+    .usp-row {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+    }
+
+    .usp-cell {
+      padding: 26px 22px;
+      border-right: 1px solid var(--border-light);
+      transition: background-color 0.2s ease;
+    }
+
+    .usp-cell:last-child {
+      border-right: none;
+    }
+
+    .usp-cell:hover {
+      background-color: #FAFCFC;
+    }
+
+    .icon-box {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 12px;
+      transition: transform 0.22s ease;
+    }
+
+    .usp-cell:hover .icon-box,
+    .service-card:hover .icon-box {
+      transform: translateY(-2px) scale(1.05);
+    }
+
+    .ib-teal { background: var(--teal-soft); color: var(--teal-deep); }
+    .ib-amber { background: var(--amber-soft); color: var(--amber-deep); }
+    .ib-emerald { background: var(--emerald-soft); color: #047857; }
+    .ib-slate { background: #E2E8F0; color: #0F172A; }
+
+    .usp-cell h3 {
+      font-size: 1rem;
+      font-weight: 800;
+      color: var(--text-main);
+      margin-bottom: 5px;
+    }
+
+    .usp-cell p {
+      font-size: 0.86rem;
+      color: var(--text-body);
+      line-height: 1.5;
+    }
+
+    .metrics-bar {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      background: #F8FAFC;
+      border-top: 1px solid var(--border-light);
+    }
+
+    .metric-item {
+      padding: 16px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 11px;
+      border-right: 1px solid var(--border-light);
+      text-align: left;
+    }
+
+    .metric-item:last-child {
+      border-right: none;
+    }
+
+    .metric-val {
+      font-size: 1.28rem;
+      font-weight: 900;
+      color: var(--teal-deep);
+      line-height: 1.1;
+    }
+
+    .metric-lbl {
+      font-size: 0.77rem;
+      color: var(--text-muted);
+      font-weight: 600;
+      line-height: 1.25;
+    }
+
+    /* ============================================================
+       SHARED BAND & SECTION TYPOGRAPHY
+       ============================================================ */
+    .band {
+      padding: 78px 22px;
+    }
+
+    .band-white {
+      background: var(--surface-white);
+      border-top: 1px solid var(--border-light);
+      border-bottom: 1px solid var(--border-light);
+    }
+
+    .band-soft {
+      background: var(--surface-soft);
+    }
+
+    .band-mist {
+      background: var(--surface-mist);
+      border-top: 1px solid var(--border-light);
+      border-bottom: 1px solid var(--border-light);
+    }
+
+    .band-dark {
+      background-color: var(--ink-dark);
+      background-image:
+        radial-gradient(circle at 15% 20%, rgba(20, 184, 166, 0.16) 0%, transparent 45%),
+        radial-gradient(circle at 85% 85%, rgba(245, 158, 11, 0.12) 0%, transparent 42%);
+      color: var(--text-on-dark);
+    }
+
+    .inner {
+      max-width: 1180px;
+      margin: 0 auto;
+    }
+
+    .sec-head {
+      text-align: center;
+      max-width: 680px;
+      margin: 0 auto 42px;
+    }
+
+    .kicker {
+      display: inline-block;
+      font-size: 0.75rem;
+      font-weight: 800;
+      letter-spacing: 0.11em;
+      text-transform: uppercase;
+      color: var(--teal-deep);
+      background: var(--teal-soft);
+      padding: 5px 14px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+
+    .kicker.amber {
+      color: var(--amber-deep);
+      background: var(--amber-soft);
+    }
+
+    .kicker.on-dark {
+      color: #99F6E4;
+      background: rgba(20, 184, 166, 0.18);
+      border: 1px solid rgba(45, 212, 191, 0.35);
+    }
+
+    .sec-head h2 {
+      font-size: clamp(1.85rem, 3.6vw, 2.45rem);
+      font-weight: 900;
+      letter-spacing: -0.025em;
+      line-height: 1.18;
+      margin-bottom: 10px;
+      color: var(--text-main);
+    }
+
+    .band-dark .sec-head h2 {
+      color: #FFFFFF;
+    }
+
+    .sec-head p {
+      font-size: 0.99rem;
+      color: var(--text-body);
+    }
+
+    .band-dark .sec-head p {
+      color: var(--text-on-dark-muted);
+    }
+
+    /* Gentle scroll motion class (ONLY applies translateY, NEVER opacity:0!) */
+    .pop-in {
+      animation: popSlide 0.52s cubic-bezier(0.22, 1, 0.36, 1) both;
+    }
+
+    @keyframes popSlide {
+      from { transform: translateY(20px); }
+      to { transform: translateY(0); }
+    }
+
+    /* ============================================================
+       INTERACTIVE SOFTWARE EXPLORER (4 TABS)
+       ============================================================ */
+    .tabs-bar {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 30px;
+    }
+
+    .exp-tab {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      border: 1px solid var(--border-light);
+      background: var(--surface-white);
+      color: var(--text-body);
+      padding: 11px 20px;
+      border-radius: 999px;
+      font-size: 0.9rem;
+      font-weight: 700;
+      cursor: pointer;
+      box-shadow: var(--shadow-sm);
+      transition: transform 0.2s ease, background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+    }
+
+    .exp-tab:hover {
+      border-color: var(--teal);
+      color: var(--teal-deep);
+      transform: translateY(-1px);
+    }
+
+    .exp-tab.active {
+      background: var(--slate-dark);
+      border-color: var(--slate-dark);
+      color: #FFFFFF;
+      box-shadow: 0 8px 20px rgba(15, 23, 42, 0.2);
+    }
+
+    .exp-tab.active svg {
+      color: var(--teal-glow);
+    }
+
+    .exp-panel {
+      display: none;
+      background: var(--surface-white);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-lg);
+      padding: 36px 34px;
+      grid-template-columns: 1.08fr 0.92fr;
+      gap: 36px;
+      align-items: center;
+      box-shadow: var(--shadow-md);
+    }
+
+    .exp-panel.active {
+      display: grid;
+      animation: panelSlide 0.34s cubic-bezier(0.22, 1, 0.36, 1) both;
+    }
+
+    @keyframes panelSlide {
+      from { opacity: 0.35; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .panel-copy h3 {
+      font-size: clamp(1.32rem, 2.4vw, 1.65rem);
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      color: var(--text-main);
+      margin-bottom: 10px;
+      line-height: 1.25;
+    }
+
+    .panel-copy > p {
+      color: var(--text-body);
+      font-size: 0.96rem;
+      margin-bottom: 16px;
+    }
+
+    .check-list {
+      list-style: none;
+      margin-bottom: 22px;
+    }
+
+    .check-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      font-size: 0.92rem;
+      color: #334155;
+      padding: 7px 0;
+      border-bottom: 1px solid #F1F5F9;
+    }
+
+    .check-list li:last-child {
+      border-bottom: none;
+    }
+
+    .check-list svg {
+      color: var(--teal);
+      flex-shrink: 0;
+      margin-top: 3px;
+    }
+
+    /* Buttons */
+    .btn-teal {
       display: inline-flex;
       align-items: center;
       justify-content: center;
       gap: 8px;
-      transition: transform 0.2s ease, opacity 0.2s ease;
-      cursor: pointer;
+      background: var(--teal-deep);
+      color: #FFFFFF;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.93rem;
+      padding: 12px 24px;
+      border-radius: 999px;
       border: none;
+      cursor: pointer;
+      transition: transform 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
     }
 
-    .btn-primary {
-      background: linear-gradient(135deg, #10b981, #059669);
-      color: #ffffff;
-    }
-
-    .btn-outline {
-      background: rgba(34, 211, 238, 0.08);
-      border: 1px solid rgba(34, 211, 238, 0.42);
-      color: #38bdf8;
-      width: 100%;
-      margin-top: 18px;
-    }
-
-    .btn-primary:hover, .btn-outline:hover {
+    .btn-teal:hover {
+      background: var(--teal);
       transform: translateY(-2px);
-      opacity: 0.95;
+      box-shadow: 0 10px 22px rgba(15, 118, 110, 0.28);
     }
 
-    /* Main Container */
-    .container {
-      max-width: 1140px;
-      margin: 0 auto;
-      padding: 60px 20px;
+    .btn-outline-dark {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      width: 100%;
+      padding: 12px 20px;
+      border-radius: 12px;
+      border: 1.5px solid #CBD5E1;
+      background: #FFFFFF;
+      color: var(--text-main);
+      font-weight: 700;
+      font-size: 0.92rem;
+      text-decoration: none;
+      transition: transform 0.2s ease, background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
     }
 
-    .section-title {
-      text-align: center;
-      font-size: clamp(1.75rem, 3.5vw, 2.3rem);
-      font-weight: 800;
-      margin-bottom: 10px;
-      background: linear-gradient(90deg, #22d3ee, #60a5fa, #a78bfa);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
+    .btn-outline-dark:hover {
+      background: var(--slate-dark);
+      border-color: var(--slate-dark);
+      color: #FFFFFF;
+      transform: translateY(-2px);
     }
 
-    .section-sub {
-      text-align: center;
-      color: var(--text-muted);
-      max-width: 670px;
-      margin: 0 auto 40px;
-      font-size: 0.98rem;
+    .btn-whatsapp {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      width: 100%;
+      padding: 13px 22px;
+      border-radius: 12px;
+      border: none;
+      background: linear-gradient(135deg, #059669, #047857);
+      color: #FFFFFF;
+      font-size: 0.97rem;
+      font-weight: 700;
+      cursor: pointer;
+      box-shadow: 0 10px 22px rgba(5, 150, 105, 0.28);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
     }
 
-    /* Why Go Digital & Service Advantages Strip */
-    .usp-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-      gap: 18px;
-      margin-bottom: 72px;
+    .btn-whatsapp:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 14px 28px rgba(5, 150, 105, 0.36);
     }
 
-    .usp-item {
-      background: linear-gradient(160deg, #0f1930, #0a1122);
-      border: 1px solid var(--border-light);
+    /* Mini App UI Cards inside Software Explorer */
+    .ui-frame {
+      background: #F8FAFC;
+      border: 1px solid #CBD5E1;
       border-radius: 16px;
-      padding: 22px 18px;
-      text-align: center;
-      transition: border-color 0.2s ease, transform 0.2s ease;
+      overflow: hidden;
+      box-shadow: 0 12px 28px rgba(15, 23, 42, 0.08);
     }
 
-    .usp-item:hover {
-      border-color: rgba(34, 211, 238, 0.55);
-      transform: translateY(-3px);
+    .ui-frame-head {
+      background: var(--slate-dark);
+      color: #F8FAFC;
+      padding: 11px 16px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.76rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
     }
 
-    .usp-icon {
-      font-size: 1.65rem;
+    .ui-frame-body {
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
     }
 
-    .usp-item strong {
-      display: block;
-      color: #ffffff;
-      font-size: 1.05rem;
-      margin: 8px 0 6px;
-    }
-
-    .usp-item span {
-      color: var(--text-muted);
-      font-size: 0.89rem;
-      display: block;
-    }
-
-    /* Cards Grid */
-    .grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-      gap: 24px;
-    }
-
-    .card {
-      background: linear-gradient(165deg, #0f1930 0%, #0b1224 100%);
-      padding: 28px;
-      border-radius: 18px;
+    .ui-row {
+      background: #FFFFFF;
       border: 1px solid var(--border-light);
-      transition: transform 0.2s ease, border-color 0.2s ease, background 0.2s ease;
-      position: relative;
+      border-radius: 11px;
+      padding: 11px 13px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 0.84rem;
+    }
+
+    .ui-row strong {
+      display: block;
+      color: var(--text-main);
+      font-size: 0.87rem;
+    }
+
+    .ui-row span.sub {
+      display: block;
+      color: var(--text-muted);
+      font-size: 0.76rem;
+    }
+
+    .pill {
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 0.71rem;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+    .pill-teal { background: var(--teal-soft); color: var(--teal-deep); }
+    .pill-amber { background: var(--amber-soft); color: var(--amber-deep); }
+    .pill-green { background: var(--emerald-soft); color: #047857; }
+    .pill-slate { background: #E2E8F0; color: #1E293B; }
+
+    /* ============================================================
+       FEATURED CLIENT PROJECTS (SHREE BALAJI & SAWALIYA)
+       ============================================================ */
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 28px;
+    }
+
+    .project-card {
+      background: var(--surface-white);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
+      box-shadow: var(--shadow-sm);
+      transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
     }
 
-    .card:hover {
-      transform: translateY(-4px);
-      background: linear-gradient(165deg, #152342 0%, #0e172e 100%);
-      border-color: rgba(34, 211, 238, 0.55);
+    .project-card:hover {
+      transform: translateY(-5px);
+      box-shadow: var(--shadow-lg);
+      border-color: #CBD5E1;
     }
 
-    .card-cyan { border-top: 4px solid #22d3ee; }
-    .card-blue { border-top: 4px solid #3b82f6; }
-    .card-emerald { border-top: 4px solid #10b981; }
-    .card-amber { border-top: 4px solid #f59e0b; }
+    .project-banner {
+      padding: 24px 26px;
+      color: #FFFFFF;
+      position: relative;
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 14px;
+    }
 
-    .card h3 {
-      font-size: 1.3rem;
+    .banner-balaji {
+      background: linear-gradient(135deg, #1E293B 0%, #9A3412 100%);
+    }
+
+    .banner-sawaliya {
+      background: linear-gradient(135deg, #0F172A 0%, #0F766E 100%);
+    }
+
+    .status-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 4px 11px;
+      border-radius: 999px;
+      font-size: 0.72rem;
+      font-weight: 700;
+      background: rgba(255, 255, 255, 0.16);
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      color: #FFFFFF;
       margin-bottom: 10px;
-      color: #ffffff;
     }
 
-    .card p {
-      color: var(--text-secondary);
-      font-size: 0.95rem;
+    .status-chip .live-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: #4ADE80;
     }
 
-    .feature-list {
-      list-style: none;
-      margin-top: 14px;
-      text-align: left;
+    .status-chip .done-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: #FCD34D;
     }
 
-    .feature-list li {
-      color: var(--text-secondary);
-      font-size: 0.9rem;
-      padding: 6px 0;
-      border-bottom: 1px solid rgba(148, 163, 184, 0.1);
+    .project-banner h3 {
+      font-size: 1.42rem;
+      font-weight: 900;
+      letter-spacing: -0.02em;
+      line-height: 1.2;
+      margin-bottom: 4px;
     }
 
-    .feature-list li:last-child {
-      border-bottom: none;
+    .project-banner p {
+      font-size: 0.87rem;
+      color: rgba(255, 255, 255, 0.85);
     }
 
-    /* About Section with Founder Photo */
-    .about-card {
-      background: linear-gradient(165deg, #0f1930 0%, #0b1224 100%);
+    .project-ver {
+      background: rgba(0, 0, 0, 0.28);
+      color: #FDE68A;
+      border: 1px solid rgba(253, 230, 138, 0.36);
+      font-size: 0.75rem;
+      font-weight: 800;
+      padding: 4px 10px;
+      border-radius: 8px;
+      white-space: nowrap;
+    }
+
+    .project-body {
+      padding: 24px 26px 26px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+      justify-content: space-between;
+    }
+
+    .project-summary {
+      font-size: 0.94rem;
+      color: var(--text-body);
+      margin-bottom: 16px;
+    }
+
+    .tag-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+      margin: 14px 0 20px;
+    }
+
+    .arch-tag {
+      font-size: 0.74rem;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 6px;
+      background: #F1F5F9;
+      color: #334155;
+      border: 1px solid #E2E8F0;
+    }
+
+    /* ============================================================
+       OTHER SERVICES WE BUILD (6-CARD GRID)
+       ============================================================ */
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+    }
+
+    .service-card {
+      background: var(--surface-white);
       border: 1px solid var(--border-light);
-      border-top: 4px solid #22d3ee;
-      border-radius: 20px;
-      padding: 34px 28px;
+      border-radius: var(--radius-md);
+      padding: 26px 24px;
+      position: relative;
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+      transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
+    }
+
+    .service-card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 3px;
+      background: linear-gradient(90deg, var(--teal), var(--amber-bright));
+      transform: scaleX(0);
+      transform-origin: left center;
+      transition: transform 0.28s ease;
+    }
+
+    .service-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-md);
+      border-color: #CBD5E1;
+    }
+
+    .service-card:hover::before {
+      transform: scaleX(1);
+    }
+
+    .service-card h3 {
+      font-size: 1.09rem;
+      font-weight: 800;
+      color: var(--text-main);
+      margin-bottom: 7px;
+    }
+
+    .service-card p {
+      font-size: 0.89rem;
+      color: var(--text-body);
+    }
+
+    /* 4-Step Process Strip */
+    .process-row {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 18px;
+      margin-top: 48px;
+      padding-top: 40px;
+      border-top: 1px solid #CBD5E1;
+    }
+
+    .process-step {
+      display: flex;
+      gap: 13px;
+      align-items: flex-start;
+    }
+
+    .step-num {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      background: var(--slate-dark);
+      color: #FCD34D;
+      font-size: 0.85rem;
+      font-weight: 900;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .process-step strong {
+      display: block;
+      font-size: 0.94rem;
+      color: var(--text-main);
+      margin-bottom: 3px;
+    }
+
+    .process-step span {
+      display: block;
+      font-size: 0.83rem;
+      color: var(--text-body);
+      line-height: 1.45;
+    }
+
+    /* ============================================================
+       ABOUT FOUNDER SECTION
+       ============================================================ */
+    .founder-card {
+      background: var(--surface-soft);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-lg);
+      padding: 38px 36px;
       display: flex;
       align-items: center;
-      gap: 32px;
+      gap: 38px;
       flex-wrap: wrap;
+      box-shadow: var(--shadow-sm);
     }
 
-    .photo-box {
-      width: 148px;
-      height: 148px;
+    .photo-frame {
+      width: 158px;
+      height: 158px;
       border-radius: 50%;
       padding: 4px;
-      background: linear-gradient(135deg, #22d3ee, #3b82f6, #818cf8);
+      background: linear-gradient(135deg, var(--teal) 0%, var(--amber-bright) 100%);
       flex-shrink: 0;
       margin: 0 auto;
+      box-shadow: 0 12px 26px rgba(15, 23, 42, 0.16);
     }
 
-    .photo-box img {
+    .photo-inner {
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+      border: 4px solid #FFFFFF;
+      overflow: hidden;
+      background: var(--slate-dark);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .photo-inner img {
       width: 100%;
       height: 100%;
       object-fit: cover;
-      border-radius: 50%;
       display: block;
-      background: #0b1224;
     }
 
     .photo-fallback {
       width: 100%;
       height: 100%;
-      border-radius: 50%;
-      background: #0b1224;
       display: none;
       align-items: center;
       justify-content: center;
-      font-size: 2.3rem;
+      font-size: 2.5rem;
       font-weight: 900;
-      color: #38bdf8;
-      letter-spacing: 1px;
+      color: #5EEAD4;
+      background: linear-gradient(145deg, #0F172A, #1E293B);
+      letter-spacing: 0.04em;
     }
 
-    .about-content {
+    .founder-copy {
       flex: 1;
       min-width: 260px;
     }
 
-    .about-tagline {
-      color: #38bdf8;
+    .founder-role {
+      font-size: 0.9rem;
       font-weight: 700;
-      font-size: 1.02rem;
+      color: var(--teal-deep);
       margin-bottom: 10px;
     }
 
-    .about-content p {
-      color: #e2e8f0;
-      font-size: 1.02rem;
-      margin-bottom: 16px;
+    .founder-copy h3 {
+      font-size: 1.65rem;
+      font-weight: 900;
+      letter-spacing: -0.02em;
+      color: var(--text-main);
+      margin-bottom: 4px;
     }
 
-    .badges {
+    .founder-copy p {
+      color: var(--text-body);
+      font-size: 0.98rem;
+      margin-bottom: 18px;
+    }
+
+    .skill-chips {
       display: flex;
       flex-wrap: wrap;
       gap: 8px;
     }
 
-    .badge {
-      padding: 6px 14px;
-      border-radius: 50px;
-      font-weight: 600;
-      font-size: 0.84rem;
-      background: rgba(34, 211, 238, 0.1);
-      border: 1px solid rgba(34, 211, 238, 0.35);
-      color: #67e8f9;
+    .chip {
+      padding: 6px 13px;
+      border-radius: 999px;
+      font-size: 0.81rem;
+      font-weight: 700;
+      background: #FFFFFF;
+      border: 1px solid #CBD5E1;
+      color: #1E293B;
+      transition: border-color 0.2s ease, transform 0.2s ease;
     }
 
-    /* Dynamic Customer Reviews */
+    .chip:hover {
+      border-color: var(--teal);
+      transform: translateY(-1px);
+    }
+
+    /* ============================================================
+       CUSTOMER REVIEWS (Dynamic from customer-reviews.json)
+       ============================================================ */
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 24px;
+    }
+
+    .review-card {
+      background: var(--surface-white);
+      border: 1px solid var(--border-light);
+      border-top: 4px solid var(--amber-bright);
+      border-radius: var(--radius-md);
+      padding: 28px 26px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      box-shadow: var(--shadow-sm);
+      transition: transform 0.22s ease, box-shadow 0.22s ease;
+    }
+
+    .review-card.alt {
+      border-top-color: var(--teal);
+    }
+
+    .review-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-md);
+    }
+
     .review-stars {
-      color: #fbbf24;
+      color: var(--amber-bright);
       font-size: 1.08rem;
       letter-spacing: 2px;
-      margin-bottom: 10px;
+      margin-bottom: 12px;
     }
 
     .review-quote {
-      color: #e2e8f0;
+      color: #334155;
       font-size: 0.95rem;
-      font-style: italic;
-      margin-bottom: 18px;
+      line-height: 1.65;
+      margin-bottom: 20px;
     }
 
-    .reviewer-meta {
-      border-top: 1px solid rgba(148, 163, 184, 0.14);
-      padding-top: 12px;
+    .review-author {
+      border-top: 1px solid var(--border-light);
+      padding-top: 13px;
     }
 
-    .reviewer-meta strong {
+    .review-author strong {
       display: block;
-      color: #ffffff;
-      font-size: 1rem;
+      color: var(--text-main);
+      font-size: 0.99rem;
     }
 
-    .reviewer-meta span {
+    .review-author span {
       display: block;
-      color: #38bdf8;
-      font-size: 0.85rem;
+      color: var(--teal-deep);
+      font-size: 0.83rem;
+      font-weight: 600;
       margin-top: 2px;
     }
 
     .reviews-empty {
+      grid-column: 1 / -1;
       text-align: center;
       color: var(--text-muted);
-      background: var(--bg-card);
-      border: 1px dashed rgba(56, 189, 248, 0.3);
-      border-radius: 16px;
-      padding: 28px 20px;
-      grid-column: 1 / -1;
+      background: var(--surface-white);
+      border: 1px dashed #CBD5E1;
+      border-radius: var(--radius-md);
+      padding: 30px 20px;
     }
 
-    /* Contact & Inquiry Box */
-    .contact-wrapper {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-      gap: 26px;
-      background: linear-gradient(145deg, #0f1b36, #0b1328);
-      border: 1px solid rgba(56, 189, 248, 0.32);
-      border-radius: 22px;
-      padding: 34px 28px;
-    }
-
-    .contact-info h3 {
-      font-size: 1.4rem;
-      margin-bottom: 14px;
-      color: #ffffff;
-    }
-
-    .contact-info p {
-      margin-bottom: 12px;
-      color: var(--text-secondary);
-      font-size: 0.98rem;
-    }
-
-    .contact-link {
-      color: var(--cyan);
-      text-decoration: none;
-      font-weight: 700;
-    }
-
-    .contact-link:hover {
-      text-decoration: underline;
-    }
-
-    .inquiry-form {
+    /* ============================================================
+       FAQ ACCORDION
+       ============================================================ */
+    .faq-list {
+      max-width: 820px;
+      margin: 0 auto;
       display: flex;
       flex-direction: column;
       gap: 12px;
     }
 
-    .inquiry-form input,
-    .inquiry-form select {
+    .faq-item {
+      background: var(--surface-soft);
+      border: 1px solid var(--border-light);
+      border-radius: 14px;
+      overflow: hidden;
+      transition: border-color 0.2s ease, background-color 0.2s ease;
+    }
+
+    .faq-item.open {
+      background: var(--surface-white);
+      border-color: var(--teal);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .faq-q {
+      width: 100%;
+      border: none;
+      background: transparent;
+      padding: 18px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      text-align: left;
+      font-size: 0.98rem;
+      font-weight: 700;
+      color: var(--text-main);
+      cursor: pointer;
+    }
+
+    .faq-plus {
+      width: 26px;
+      height: 26px;
+      border-radius: 50%;
+      background: #E2E8F0;
+      color: var(--text-main);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.05rem;
+      font-weight: 700;
+      flex-shrink: 0;
+      transition: transform 0.25s ease, background-color 0.25s ease, color 0.25s ease;
+    }
+
+    .faq-item.open .faq-plus {
+      transform: rotate(45deg);
+      background: var(--teal-deep);
+      color: #FFFFFF;
+    }
+
+    .faq-a {
+      display: none;
+      padding: 0 20px 18px;
+      font-size: 0.92rem;
+      color: var(--text-body);
+      line-height: 1.62;
+    }
+
+    .faq-item.open .faq-a {
+      display: block;
+    }
+
+    /* ============================================================
+       CONTACT & INQUIRY BAND
+       ============================================================ */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 0.95fr 1.05fr;
+      gap: 36px;
+      align-items: center;
+    }
+
+    .contact-details {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      margin-top: 24px;
+    }
+
+    .contact-row {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      padding: 13px 16px;
+      border-radius: 13px;
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid var(--border-dark);
+      text-decoration: none;
+      transition: border-color 0.2s ease, transform 0.2s ease;
+    }
+
+    a.contact-row:hover {
+      border-color: var(--teal-glow);
+      transform: translateX(3px);
+    }
+
+    .c-icon {
+      width: 40px;
+      height: 40px;
+      border-radius: 10px;
+      background: rgba(20, 184, 166, 0.16);
+      color: var(--teal-glow);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .contact-row small {
+      display: block;
+      font-size: 0.74rem;
+      color: #94A3B8;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    .contact-row strong {
+      display: block;
+      font-size: 0.96rem;
+      color: #FFFFFF;
+    }
+
+    .form-card {
+      background: #FFFFFF;
+      color: var(--text-main);
+      border-radius: var(--radius-lg);
+      padding: 32px 28px;
+      box-shadow: var(--shadow-dark);
+    }
+
+    .form-card h3 {
+      font-size: 1.32rem;
+      font-weight: 800;
+      color: var(--text-main);
+      margin-bottom: 5px;
+    }
+
+    .form-card > p {
+      font-size: 0.88rem;
+      color: var(--text-body);
+      margin-bottom: 18px;
+    }
+
+    .wa-form {
+      display: flex;
+      flex-direction: column;
+      gap: 13px;
+    }
+
+    .wa-form label {
+      display: block;
+      font-size: 0.79rem;
+      font-weight: 700;
+      color: #334155;
+      margin-bottom: 5px;
+    }
+
+    .wa-form input,
+    .wa-form select {
       width: 100%;
       padding: 12px 14px;
       border-radius: 10px;
-      border: 1px solid rgba(56, 189, 248, 0.28);
-      background: #050914;
-      color: #f8fafc;
-      font-size: 0.95rem;
+      border: 1.5px solid #CBD5E1;
+      background: #F8FAFC;
+      color: var(--text-main);
+      font-size: 0.94rem;
       outline: none;
+      transition: border-color 0.2s ease, background-color 0.2s ease;
     }
 
-    .inquiry-form input:focus,
-    .inquiry-form select:focus {
-      border-color: var(--cyan);
+    .wa-form input:focus,
+    .wa-form select:focus {
+      border-color: var(--teal);
+      background: #FFFFFF;
     }
 
-    /* Floating WhatsApp Button */
+    /* ============================================================
+       FOOTER
+       ============================================================ */
+    footer {
+      background: #070C16;
+      color: #94A3B8;
+      padding: 40px 22px 34px;
+      text-align: center;
+      border-top: 1px solid rgba(148, 163, 184, 0.14);
+      font-size: 0.9rem;
+    }
+
+    .footer-links {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 14px 24px;
+      margin-bottom: 18px;
+    }
+
+    .footer-links a {
+      color: #CBD5E1;
+      text-decoration: none;
+      font-size: 0.86rem;
+      font-weight: 600;
+      transition: color 0.2s ease;
+    }
+
+    .footer-links a:hover {
+      color: var(--teal-glow);
+    }
+
+    footer strong {
+      color: #E2E8F0;
+    }
+
+    .footer-thanks {
+      color: #FCD34D;
+      font-weight: 600;
+      margin-top: 6px;
+      font-size: 0.96rem;
+    }
+
+    .footer-sub {
+      color: #64748B;
+      font-size: 0.8rem;
+      margin-top: 8px;
+    }
+
+    /* Floating WhatsApp & Back-to-Top */
     .float-wa {
       position: fixed;
-      bottom: 20px;
       right: 20px;
-      background: #16a34a;
-      color: #ffffff;
-      padding: 12px 20px;
-      border-radius: 50px;
-      font-weight: 700;
-      font-size: 0.95rem;
+      bottom: 20px;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: #059669;
+      color: #FFFFFF;
       text-decoration: none;
-      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.45);
+      padding: 12px 20px;
+      border-radius: 999px;
+      font-size: 0.92rem;
+      font-weight: 700;
+      box-shadow: 0 10px 24px rgba(5, 150, 105, 0.42);
       z-index: 999;
-      transition: transform 0.2s ease;
+      transition: transform 0.2s ease, background-color 0.2s ease;
     }
 
     .float-wa:hover {
-      transform: scale(1.05);
+      background: #047857;
+      transform: translateY(-2px) scale(1.03);
     }
 
-    /* Footer */
-    footer {
-      background: #03060e;
-      text-align: center;
-      padding: 34px 20px;
-      margin-top: 55px;
-      border-top: 1px solid rgba(34, 211, 238, 0.18);
-      color: var(--text-muted);
-      font-size: 0.94rem;
+    .to-top {
+      position: fixed;
+      left: 20px;
+      bottom: 20px;
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      border: 1px solid #CBD5E1;
+      background: #FFFFFF;
+      color: var(--text-main);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      box-shadow: var(--shadow-md);
+      z-index: 998;
+      opacity: 0;
+      pointer-events: none;
+      transform: translateY(10px);
+      transition: opacity 0.22s ease, transform 0.22s ease, background-color 0.22s ease;
     }
 
-    footer .thanks-msg {
-      color: #38bdf8;
-      font-weight: 600;
-      margin-top: 6px;
-      font-size: 0.98rem;
+    .to-top.show {
+      opacity: 1;
+      pointer-events: auto;
+      transform: translateY(0);
     }
 
-    footer .footer-sub {
-      margin-top: 8px;
-      font-size: 0.85rem;
-      color: #64748b;
+    .to-top:hover {
+      background: var(--slate-dark);
+      color: #FFFFFF;
+      border-color: var(--slate-dark);
     }
 
-    /* Mobile Responsive Rules */
-    @media (max-width: 768px) {
-      nav {
-        padding: 13px 5%;
-        flex-wrap: wrap;
+    /* ============================================================
+       RESPONSIVE BREAKPOINTS (Old Android Phones to Large Monitors)
+       ============================================================ */
+    @media (max-width: 980px) {
+      .hero-inner {
+        grid-template-columns: 1fr;
+        gap: 36px;
+        text-align: center;
       }
+      .founder-line,
+      .hero-cta-row,
+      .hero-meta-list {
+        justify-content: center;
+      }
+      .hero-desc {
+        margin-left: auto;
+        margin-right: auto;
+      }
+      .hero-chip {
+        display: none;
+      }
+      .usp-row,
+      .metrics-bar {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .usp-cell:nth-child(2),
+      .metric-item:nth-child(2) {
+        border-right: none;
+      }
+      .usp-cell:nth-child(1),
+      .usp-cell:nth-child(2),
+      .metric-item:nth-child(1),
+      .metric-item:nth-child(2) {
+        border-bottom: 1px solid var(--border-light);
+      }
+      .exp-panel.active {
+        grid-template-columns: 1fr;
+        padding: 28px 22px;
+      }
+      .projects-grid {
+        grid-template-columns: 1fr;
+      }
+      .services-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .process-row {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+    }
 
+    @media (max-width: 720px) {
       .menu-btn {
-        display: block;
+        display: inline-flex;
       }
-
+      .nav-inner {
+        flex-wrap: wrap;
+        padding: 12px 18px;
+      }
       .nav-links {
         display: none;
         width: 100%;
         flex-direction: column;
-        align-items: flex-start;
-        gap: 14px;
-        padding-top: 15px;
-        margin-top: 12px;
-        border-top: 1px solid var(--border-light);
+        align-items: stretch;
+        gap: 4px;
+        padding-top: 12px;
+        margin-top: 8px;
+        border-top: 1px solid rgba(148, 163, 184, 0.16);
       }
-
       .nav-links.active {
         display: flex;
       }
-
-      header {
-        padding: 60px 16px 65px;
+      .nav-links a {
+        padding: 9px 4px;
       }
-
-      .container {
-        padding: 45px 16px;
-      }
-
-      .about-card {
+      .nav-links a.nav-cta {
         text-align: center;
-        padding: 26px 20px;
+        margin-top: 6px;
       }
-
-      .badges {
+      .hero {
+        padding: 46px 18px 88px;
+      }
+      .trust-wrap {
+        padding: 0 14px;
+        margin-top: -42px;
+      }
+      .usp-row {
+        grid-template-columns: 1fr;
+      }
+      .usp-cell {
+        border-right: none !important;
+        border-bottom: 1px solid var(--border-light);
+        padding: 20px 18px;
+      }
+      .usp-cell:last-child {
+        border-bottom: none;
+      }
+      .metrics-bar {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .metric-item {
+        padding: 14px 12px;
+        flex-direction: column;
+        text-align: center;
+        gap: 4px;
+      }
+      .band {
+        padding: 58px 16px;
+      }
+      .services-grid,
+      .process-row {
+        grid-template-columns: 1fr;
+      }
+      .founder-card {
+        text-align: center;
+        padding: 28px 20px;
+        gap: 22px;
+      }
+      .skill-chips {
         justify-content: center;
       }
-
+      .project-banner {
+        flex-direction: column;
+        padding: 20px 20px;
+      }
+      .project-body {
+        padding: 20px;
+      }
+      .form-card {
+        padding: 24px 18px;
+      }
       .float-wa {
-        bottom: 15px;
-        right: 15px;
+        right: 14px;
+        bottom: 14px;
         padding: 11px 16px;
-        font-size: 0.88rem;
+        font-size: 0.86rem;
+      }
+      .to-top {
+        left: 14px;
+        bottom: 14px;
+        width: 38px;
+        height: 38px;
       }
     }
 
     @media (prefers-reduced-motion: reduce) {
-      * {
+      *, *::before, *::after {
+        animation: none !important;
         transition: none !important;
         scroll-behavior: auto !important;
       }
@@ -633,284 +2011,977 @@
 </head>
 <body>
 
-  <nav>
-    <a href="#" class="brand">
-      <!-- Crisp Custom SVG Logo (Zero external file needed) -->
-      <svg class="brand-icon" viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-        <defs>
-          <linearGradient id="jpGrad" x1="0" y1="0" x2="44" y2="44" gradientUnits="userSpaceOnUse">
-            <stop offset="0%" stop-color="#22d3ee" />
-            <stop offset="55%" stop-color="#3b82f6" />
-            <stop offset="100%" stop-color="#818cf8" />
-          </linearGradient>
-        </defs>
-        <rect x="2" y="2" width="40" height="40" rx="11" fill="#0b152c" stroke="url(#jpGrad)" stroke-width="2.5" />
-        <text x="22" y="27" text-anchor="middle" fill="#f8fafc" font-family="Segoe UI, sans-serif" font-weight="900" font-size="16" letter-spacing="0.5">JP</text>
-      </svg>
-      <span class="brand-text">JP Software Solution</span>
-    </a>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
 
-    <button class="menu-btn" id="menuBtn" aria-label="Toggle Menu">☰</button>
-    <div class="nav-links" id="navLinks">
-      <a href="#about">About</a>
-      <a href="#projects">Software</a>
-      <a href="#reviews">Customer Reviews</a>
-      <a href="#contact">Contact</a>
+  <!-- STICKY NAVIGATION -->
+  <nav class="site-nav" id="siteNav">
+    <div class="nav-inner">
+      <a href="#top" class="brand" aria-label="JP Software Solution Home">
+        <svg class="brand-mark" viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <rect x="2" y="2" width="40" height="40" rx="11" fill="#0F172A" stroke="#14B8A6" stroke-width="2.5"/>
+          <path d="M2 13C2 6.92487 6.92487 2 13 2H31C37.0751 2 42 6.92487 42 13" stroke="#F59E0B" stroke-width="2.5" stroke-linecap="round"/>
+          <text x="22" y="27.5" text-anchor="middle" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-weight="900" font-size="16" letter-spacing="0.5">JP</text>
+        </svg>
+        <span class="brand-name">JP Software <span>Solution</span></span>
+      </a>
+
+      <button type="button" class="menu-btn" id="menuBtn" aria-label="Toggle navigation menu" aria-expanded="false">☰</button>
+
+      <div class="nav-links" id="navLinks">
+        <a href="#projects">Software</a>
+        <a href="#work">Projects</a>
+        <a href="#services">Services</a>
+        <a href="#about">About</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contact" class="nav-cta">Contact</a>
+      </div>
     </div>
   </nav>
 
-  <header>
-    <h1>JP Software Solution</h1>
-    <div class="founder-line">Founded by Jitendra Patidar</div>
-    <p class="hero-desc">Fast and secure offline billing software, customer management, payment management system, and multi-year database backup—custom-built for your shop's exact workflow.</p>
-    <a href="#projects" class="btn-explore">Explore Software ↓</a>
-  </header>
+  <!-- HERO SECTION -->
+  <header class="hero" id="top">
+    <div class="hero-inner">
+      <div class="hero-copy enter-glide">
+        <div class="hero-eyebrow"><span class="dot"></span> Mandsaur, MP • Custom Desktop Software</div>
+        <h1>JP Software <span>Solution</span></h1>
+        <div class="founder-line">Founded by Jitendra Patidar</div>
+        <p class="hero-desc">Fast, dependable offline desktop billing software, customer passbook ledgers, stock management, and scheduled Google Drive database backup—tailored to your shop's exact workflow.</p>
 
-  <main class="container">
+        <div class="hero-cta-row">
+          <a href="#projects" class="btn-explore">
+            Explore Software
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M19 12l-7 7-7-7"/></svg>
+          </a>
+        </div>
 
-    <!-- Why Go Digital & Service Advantages -->
-    <div class="usp-grid">
-      <div class="usp-item">
-        <div class="usp-icon">📱</div>
-        <strong>Move from Paper Registers to Digital</strong>
-        <span>Leave behind manual register calculations—step into the digital era with fast counter billing and instant PDF bills.</span>
+        <ul class="hero-meta-list">
+          <li>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
+            Offline-First Windows App
+          </li>
+          <li>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
+            No Monthly Server Fees
+          </li>
+          <li>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
+            Direct Developer Support
+          </li>
+        </ul>
       </div>
-      <div class="usp-item">
-        <div class="usp-icon">🛠️</div>
-        <strong>100% Custom-Built for Your Shop</strong>
-        <span>We design your bill format, item fields, and software workflow according to your exact shop requirements.</span>
-      </div>
-      <div class="usp-item">
-        <div class="usp-icon">🚫</div>
-        <strong>No Monthly Fees or Subscriptions</strong>
-        <span>Pay once for installation and run your business smoothly without recurring monthly server fees.</span>
-      </div>
-      <div class="usp-item">
-        <div class="usp-icon">🤝</div>
-        <strong>Dedicated &amp; Superior Service</strong>
-        <span>Unlike big companies with slow ticket queues, get fast, personal, and direct support whenever you need it.</span>
+
+      <!-- INTERACTIVE LIVE BILLING MOCKUP -->
+      <div class="hero-showcase enter-glide enter-d2">
+        <div class="hero-chip top-left">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          Encrypted Admin PIN
+        </div>
+
+        <div class="mockup-shell" aria-label="Interactive Billing Software Preview">
+          <div class="mockup-titlebar">
+            <div class="win-dots" aria-hidden="true">
+              <span class="wd-r"></span>
+              <span class="wd-y"></span>
+              <span class="wd-g"></span>
+            </div>
+            <div class="mockup-app-name">JP Billing Desk — Interactive Preview</div>
+          </div>
+
+          <div class="mockup-body">
+            <div class="mock-mode-tabs" role="tablist" aria-label="Preview Bill Mode">
+              <button type="button" class="mock-tab-btn active" data-mode="gst" role="tab" aria-selected="true">GST Invoice</button>
+              <button type="button" class="mock-tab-btn" data-mode="estimate" role="tab" aria-selected="false">Estimate Bill</button>
+              <button type="button" class="mock-tab-btn" data-mode="quotation" role="tab" aria-selected="false">Quotation</button>
+            </div>
+
+            <div class="mock-content" id="mockContent">
+              <div class="mock-inv-meta">
+                <div>
+                  <strong id="mockBillNo">Tax Invoice #SE-0148</strong>
+                  <span id="mockParty">Sample Hardware Customer • 18-12-2026</span>
+                </div>
+                <span class="mock-badge" id="mockBadge">HSN &amp; GST</span>
+              </div>
+
+              <table class="mock-table">
+                <thead>
+                  <tr>
+                    <th>Item / Service</th>
+                    <th class="num">Qty</th>
+                    <th class="num">Amount</th>
+                  </tr>
+                </thead>
+                <tbody id="mockRows">
+                  <tr><td>PVC Pipe Set (Sample)</td><td class="num tabular">4 × 450</td><td class="num tabular">₹ 1,800</td></tr>
+                  <tr><td>Fitting Material</td><td class="num tabular">2 × 600</td><td class="num tabular">₹ 1,200</td></tr>
+                  <tr><td>CGST + SGST (18%)</td><td class="num tabular">Auto</td><td class="num tabular">₹ 540</td></tr>
+                </tbody>
+              </table>
+
+              <div class="mock-summary">
+                <div>
+                  <div class="label" id="mockTotalLabel">Grand Total (Rounded)</div>
+                  <div class="sub" id="mockSubNote">Ready for A4 Print &amp; PDF</div>
+                </div>
+                <div class="total tabular" id="mockTotalVal">₹ 3,540.00</div>
+              </div>
+            </div>
+
+            <div class="mock-footer-bar">
+              <span><span class="online-dot"></span>SQLite Local DB Ready</span>
+              <span>Ctrl +/- Zoom Saved</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-chip bottom-right">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"/></svg>
+          3-Slot Google Drive Sync
+        </div>
       </div>
     </div>
+  </header>
 
-    <!-- About Section -->
-    <section id="about">
-      <h2 class="section-title">About Jitendra Patidar</h2>
-      <p class="section-sub">Practical, shop-tested software engineered for speed, data safety, and ease of use.</p>
-
-      <div class="about-card">
-        <!-- Upload your square photo named "jitendra.jpg" in the same GitHub folder -->
-        <div class="photo-box">
-          <img src="jitendra.jpg" alt="Jitendra Patidar - Founder of JP Software Solution" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
-          <div class="photo-fallback">JP</div>
+  <!-- OVERLAPPING TRUST & ADVANTAGES STRIP -->
+  <div class="trust-wrap">
+    <div class="trust-card enter-glide enter-d1">
+      <div class="usp-row">
+        <div class="usp-cell">
+          <div class="icon-box ib-teal">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+          </div>
+          <h3>Registers to Digital</h3>
+          <p>Leave slow manual bill books behind—generate neat digital bills and printable A4 PDFs in seconds.</p>
         </div>
 
-        <div class="about-content">
-          <div class="about-tagline">Founder of JP Software Solution • Based in Mandsaur, MP</div>
-          <p>
-            Hi! I am <strong>Jitendra Patidar</strong>. I build lightweight, high-speed <strong>offline desktop software</strong> that runs smoothly on any Windows PC or laptop—complete with instant A4 PDF generation, Admin PIN security, and one-click Google Drive database backup so your shop's records stay safe for years.
-          </p>
-          <div class="badges">
-            <span class="badge">Custom Shop Billing</span>
-            <span class="badge">Customer &amp; Payment Ledger</span>
-            <span class="badge">A4 &amp; Thermal PDF Print</span>
-            <span class="badge">Google Drive DB Backup</span>
-            <span class="badge">Admin PIN Security</span>
+        <div class="usp-cell">
+          <div class="icon-box ib-amber">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+          </div>
+          <h3>Custom-Built for Your Shop</h3>
+          <p>Your invoice layout, item fields, vehicle/site details, and reports match the way your shop works.</p>
+        </div>
+
+        <div class="usp-cell">
+          <div class="icon-box ib-slate">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2"/><line x1="2" y1="10" x2="22" y2="10"/></svg>
+          </div>
+          <h3>No Monthly Server Fees</h3>
+          <p>One-time installation setup—keep billing smoothly offline without recurring cloud subscription bills.</p>
+        </div>
+
+        <div class="usp-cell">
+          <div class="icon-box ib-emerald">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+          </div>
+          <h3>Direct Developer Support</h3>
+          <p>Skip long call-center queues—connect directly with the developer on call or WhatsApp when needed.</p>
+        </div>
+      </div>
+
+      <div class="metrics-bar">
+        <div class="metric-item">
+          <div class="metric-val tabular">1 Lakh+</div>
+          <div class="metric-lbl">Bills Capacity<br/>(SQLite WAL DB)</div>
+        </div>
+        <div class="metric-item">
+          <div class="metric-val tabular">2</div>
+          <div class="metric-lbl">Delivered Shop<br/>Software Suites</div>
+        </div>
+        <div class="metric-item">
+          <div class="metric-val tabular">3-Slot</div>
+          <div class="metric-lbl">Daily Scheduled<br/>Drive Backup</div>
+        </div>
+        <div class="metric-item">
+          <div class="metric-val tabular">₹0</div>
+          <div class="metric-lbl">Monthly Cloud<br/>Server Charges</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- INTERACTIVE SOFTWARE EXPLORER -->
+  <section class="band band-soft" id="projects">
+    <div class="inner">
+      <div class="sec-head">
+        <span class="kicker">Explore Software</span>
+        <h2>Designed Around Real Counter Work</h2>
+        <p>Select any module below to see how our custom desktop software handles daily billing, customer accounts, stock, and data safety.</p>
+      </div>
+
+      <div class="tabs-bar" role="tablist" aria-label="Software Modules">
+        <button type="button" class="exp-tab active" data-tab="billing" role="tab" aria-selected="true">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 2v20l2-1 2 1 2-1 2 1 2-1 2 1 2-1 2 1V2l-2 1-2-1-2 1-2-1-2 1-2-1-2 1z"/><path d="M8 7h8M8 11h8M8 15h5"/></svg>
+          Billing &amp; Modes
+        </button>
+        <button type="button" class="exp-tab" data-tab="ledger" role="tab" aria-selected="false">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+          Customer &amp; Passbook
+        </button>
+        <button type="button" class="exp-tab" data-tab="stock" role="tab" aria-selected="false">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg>
+          Stock Manager
+        </button>
+        <button type="button" class="exp-tab" data-tab="security" role="tab" aria-selected="false">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          Backup &amp; Security
+        </button>
+      </div>
+
+      <!-- TAB 1: BILLING -->
+      <div class="exp-panel active" id="panel-billing" role="tabpanel">
+        <div class="panel-copy">
+          <h3>Fast GST, Estimate &amp; Quotation Billing</h3>
+          <p>Create accurate, clean bills smoothly even when the internet is down—with separate numbering series, automatic tax math, and your shop's custom header and logo.</p>
+          <ul class="check-list">
+            <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>GST Tax Invoices (HSN, CGST/SGST &amp; IGST), Estimates &amp; Instant Quotations</li>
+            <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Quick customer, vehicle &amp; product auto-fill to save counter time</li>
+            <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Backdate billing option with consistent totals and rounding</li>
+            <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>A4 / Thermal Print &amp; PDF export plus saved Ctrl +/- / 0 screen zoom</li>
+          </ul>
+          <a href="https://wa.me/917247489015?text=Hello%20Jitendra%2C%20I%20want%20details%20about%20Custom%20Offline%20Billing%20Software%20for%20my%20shop." target="_blank" rel="noopener" class="btn-teal">Ask About Billing Software →</a>
+        </div>
+
+        <div class="ui-frame" aria-hidden="true">
+          <div class="ui-frame-head"><span>BILLING WORKSPACE</span><span style="color:#5EEAD4;">OFFLINE READY</span></div>
+          <div class="ui-frame-body">
+            <div class="ui-row"><div><strong>GST Tax Invoice</strong><span class="sub">HSN, Intra/Inter-State tax &amp; bank details</span></div><span class="pill pill-teal">TAX BILL</span></div>
+            <div class="ui-row"><div><strong>Estimate / Counter Receipt</strong><span class="sub">Simple layout for fast everyday counter bills</span></div><span class="pill pill-green">FAST</span></div>
+            <div class="ui-row"><div><strong>Instant Quotation PDF</strong><span class="sub">Share price estimates without affecting accounts</span></div><span class="pill pill-amber">QUOTE</span></div>
+            <div class="ui-row"><div><strong>Keyboard-Friendly Flow</strong><span class="sub">Ctrl+S Save • Ctrl+P Print • F2 Add Row</span></div><span class="pill pill-slate">SPEED</span></div>
           </div>
         </div>
       </div>
-    </section>
 
-    <!-- Our Software Solutions (Shop-Only) -->
-    <section id="projects" style="margin-top: 72px;">
-      <h2 class="section-title">Our Software Solutions</h2>
-      <p class="section-sub">Tailored desktop software crafted around your shop's billing style, bill format, and daily operations.</p>
-      <div class="grid">
-        <div class="card card-cyan">
-          <div>
-            <h3>🧾 Offline GST &amp; Estimate Billing</h3>
-            <p>Upgrade from handwritten bills to fast, accurate digital billing that works smoothly even without internet.</p>
-            <ul class="feature-list">
-              <li>✓ 1-Click switch between GST Tax Invoice &amp; Estimate (Kachha Bill)</li>
-              <li>✓ Smart product search with auto HSN, unit &amp; rate fill</li>
-              <li>✓ Bill format customized with your shop name, logo &amp; bank details</li>
-            </ul>
-          </div>
-          <a href="https://wa.me/917247489015?text=Hello%20Jitendra%2C%20I%20want%20details%20about%20Custom%20Offline%20Billing%20Software%20for%20my%20shop." target="_blank" rel="noopener" class="btn-outline">Inquire on WhatsApp →</a>
+      <!-- TAB 2: LEDGER -->
+      <div class="exp-panel" id="panel-ledger" role="tabpanel">
+        <div class="panel-copy">
+          <h3>Bank-Style Customer &amp; Vehicle Passbook</h3>
+          <p>Replace scattered diary entries with a clear chronological statement showing every bill, payment receipt, payment mode, and running balance.</p>
+          <ul class="check-list">
+            <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Date-wise debit, credit &amp; running balance formatted like a bank passbook</li>
+            <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Track partial installments across Cash, UPI, and Bank Transfer modes</li>
+            <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Customer &amp; vehicle-based quick search across older bills</li>
+            <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>1-click printable PDF statement to share with parties anytime</li>
+          </ul>
+          <a href="https://wa.me/917247489015?text=Hello%20Jitendra%2C%20I%20want%20details%20about%20Customer%20%26%20Passbook%20Payment%20Management." target="_blank" rel="noopener" class="btn-teal">Ask About Passbook Module →</a>
         </div>
 
-        <div class="card card-blue">
-          <div>
-            <h3>👥 Customer &amp; Payment Management</h3>
-            <p>Eliminate register confusion—track every customer's bills, received payments, and pending Udhar in one place.</p>
-            <ul class="feature-list">
-              <li>✓ Complete customer profile &amp; instant old-bill search</li>
-              <li>✓ Easy Udhar / Jama payment tracking &amp; live due balance</li>
-              <li>✓ 1-Click printable Customer Ledger Statement PDF</li>
-            </ul>
+        <div class="ui-frame" aria-hidden="true">
+          <div class="ui-frame-head"><span>CUSTOMER PASSBOOK VIEW</span><span style="color:#FCD34D;">PDF EXPORT</span></div>
+          <div class="ui-frame-body">
+            <div class="ui-row"><div><strong>10-12-2026 • Bill #0142</strong><span class="sub">Debit: ₹ 5,500.00</span></div><span class="pill pill-amber tabular">Bal ₹ 5,500</span></div>
+            <div class="ui-row"><div><strong>12-12-2026 • Payment Received</strong><span class="sub">Credit: ₹ 3,200.00 (UPI)</span></div><span class="pill pill-teal tabular">Bal ₹ 2,300</span></div>
+            <div class="ui-row"><div><strong>16-12-2026 • Payment Received</strong><span class="sub">Credit: ₹ 2,300.00 (Cash)</span></div><span class="pill pill-green tabular">Settled ₹ 0</span></div>
+            <div class="ui-row"><div><strong>Fast Indexed Search</strong><span class="sub">Filter by party name, mobile or bill number</span></div><span class="pill pill-slate">HISTORY</span></div>
           </div>
-          <a href="https://wa.me/917247489015?text=Hello%20Jitendra%2C%20I%20want%20details%20about%20Customer%20%26%20Payment%20Management%20Software." target="_blank" rel="noopener" class="btn-outline">Inquire on WhatsApp →</a>
-        </div>
-
-        <div class="card card-emerald">
-          <div>
-            <h3>🔒 Full Security &amp; Multi-Year Google Drive Backup</h3>
-            <p>Complete data safety with reliable service—so your business records stay protected for years to come.</p>
-            <ul class="feature-list">
-              <li>✓ Connect your own Google Drive in Settings for multi-year DB backup</li>
-              <li>✓ Admin PIN lock so staff cannot edit or delete old bills</li>
-              <li>✓ Fast 1-click data restore on a new PC + direct developer service</li>
-            </ul>
-          </div>
-          <a href="https://wa.me/917247489015?text=Hello%20Jitendra%2C%20I%20want%20to%20know%20more%20about%20Data%20Security%20%26%20Google%20Drive%20Backup." target="_blank" rel="noopener" class="btn-outline">Inquire on WhatsApp →</a>
         </div>
       </div>
-    </section>
 
-    <!-- Customer Reviews Section (Auto-loaded from customer-reviews.json in your GitHub repo) -->
-    <section id="reviews" style="margin-top: 72px;">
-      <h2 class="section-title">Customer Reviews</h2>
-      <p class="section-sub">Real feedback from shop owners using our custom offline billing software.</p>
-      <div class="grid" id="reviewsContainer"></div>
-    </section>
-
-    <!-- Contact Section (Shop-Only Inquiry) -->
-    <section id="contact" style="margin-top: 72px;">
-      <h2 class="section-title">Get Your Custom Shop Software</h2>
-      <p class="section-sub">Message directly on WhatsApp or send your shop requirement below—pricing is tailored to your exact features.</p>
-      <div class="contact-wrapper">
-        <div class="contact-info">
-          <h3>JP Software Solution</h3>
-          <p>📍 <strong>Location:</strong> Mandsaur, Madhya Pradesh, India</p>
-          <p>📱 <strong>WhatsApp / Direct Call:</strong> <a href="https://wa.me/917247489015" target="_blank" rel="noopener" class="contact-link">+91 7247489015</a></p>
-          <p>📧 <strong>Email:</strong> <a href="mailto:jitendrapatidar36920@gmail.com" class="contact-link">jitendrapatidar36920@gmail.com</a></p>
-          <p>💻 <strong>GitHub:</strong> <a href="https://github.com/jitendrapatidardev" target="_blank" rel="noopener" class="contact-link">github.com/jitendrapatidardev</a></p>
+      <!-- TAB 3: STOCK -->
+      <div class="exp-panel" id="panel-stock" role="tabpanel">
+        <div class="panel-copy">
+          <h3>Smart Stock Manager &amp; Alerts</h3>
+          <p>Monitor incoming purchases and available quantities directly from your admin dashboard—with helpful low-stock reminders that keep counter billing moving.</p>
+          <ul class="check-list">
+            <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Add purchase stock entries with supplier notes, unit &amp; purchase rate</li>
+            <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Live remaining stock balance calculated cleanly from entries &amp; bills</li>
+            <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Non-blocking zero/low stock warning so urgent billing stays unblocked</li>
+            <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Date-wise stock movement history for easy verification</li>
+          </ul>
+          <a href="https://wa.me/917247489015?text=Hello%20Jitendra%2C%20I%20want%20details%20about%20the%20Stock%20Manager%20module." target="_blank" rel="noopener" class="btn-teal">Ask About Stock Manager →</a>
         </div>
 
-        <form class="inquiry-form" id="waForm">
-          <input type="text" id="custName" placeholder="Your Name / Shop Name" required />
-          <select id="softType">
-            <option value="Custom Offline GST & Estimate Billing Software">Custom Offline GST &amp; Estimate Billing Software</option>
-            <option value="Customer & Payment Management (Udhar Khata) Software">Customer &amp; Payment Management (Udhar Khata) Software</option>
-            <option value="Complete Shop Billing + Google Drive Backup Software">Complete Shop Billing + Google Drive Backup Software</option>
-            <option value="Other Custom Shop Software">Other Custom Shop Software</option>
-          </select>
-          <input type="text" id="custCity" placeholder="Your City / Village (e.g., Mandsaur)" />
-          <button type="submit" class="btn-primary" style="width: 100%;">Send Inquiry on WhatsApp →</button>
-        </form>
+        <div class="ui-frame" aria-hidden="true">
+          <div class="ui-frame-head"><span>LIVE STOCK OVERVIEW</span><span style="color:#5EEAD4;">ADMIN VIEW</span></div>
+          <div class="ui-frame-body">
+            <div class="ui-row"><div><strong>Material A — Purchase Entry</strong><span class="sub">+120 Bags added with supplier note</span></div><span class="pill pill-green">IN STOCK</span></div>
+            <div class="ui-row"><div><strong>Material B — Running Balance</strong><span class="sub">Updated automatically from saved bills</span></div><span class="pill pill-teal tabular">18 Left</span></div>
+            <div class="ui-row"><div><strong>Material C — Reorder Alert</strong><span class="sub">Gentle alert banner (billing stays open)</span></div><span class="pill pill-amber">LOW STOCK</span></div>
+            <div class="ui-row"><div><strong>Movement Audit Log</strong><span class="sub">Track every addition and sale date-wise</span></div><span class="pill pill-slate">INDEXED</span></div>
+          </div>
+        </div>
       </div>
-    </section>
 
-  </main>
+      <!-- TAB 4: BACKUP & SECURITY -->
+      <div class="exp-panel" id="panel-security" role="tabpanel">
+        <div class="panel-copy">
+          <h3>Multi-Year Cloud Backup &amp; Desktop Security</h3>
+          <p>Keep your shop's records safe inside your own Gmail Google Drive with scheduled rolling snapshots and strong offline desktop security layers.</p>
+          <ul class="check-list">
+            <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>3-slot scheduled Google Drive sync with latest &amp; previous safety copies</li>
+            <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>1-click database restore on a new PC or after Windows reinstall</li>
+            <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Offline-first architecture with encrypted Admin PIN protection</li>
+            <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>System Date Guard warns if the laptop clock falls behind last bill date</li>
+          </ul>
+          <a href="https://wa.me/917247489015?text=Hello%20Jitendra%2C%20I%20want%20details%20about%20Security%20%26%20Google%20Drive%20Backup." target="_blank" rel="noopener" class="btn-teal">Ask About Backup &amp; Security →</a>
+        </div>
 
-  <a href="https://wa.me/917247489015?text=Hello%20Jitendra%2C%20I%20visited%20JP%20Software%20Solution%20and%20want%20to%20discuss%20custom%20software%20for%20my%20shop." target="_blank" rel="noopener" class="float-wa">💬 WhatsApp</a>
+        <div class="ui-frame" aria-hidden="true">
+          <div class="ui-frame-head"><span>CLOUD &amp; SECURITY STATUS</span><span style="color:#4ADE80;">PROTECTED</span></div>
+          <div class="ui-frame-body">
+            <div class="ui-row"><div><strong>Scheduled Cloud Sync</strong><span class="sub">3 daily slots (11 AM • 6 PM • 9 PM)</span></div><span class="pill pill-green">AUTO</span></div>
+            <div class="ui-row"><div><strong>2-File Safety Rotation</strong><span class="sub">Keeps latest &amp; previous backup copy clean</span></div><span class="pill pill-teal">2-COPY</span></div>
+            <div class="ui-row"><div><strong>Crash-Resistant SQLite</strong><span class="sub">WAL journaling + verified snapshot backups</span></div><span class="pill pill-slate">SAFE DB</span></div>
+            <div class="ui-row"><div><strong>System Date Guard</strong><span class="sub">Protects bill date sequence on clock resets</span></div><span class="pill pill-amber">ACTIVE</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
 
+  <!-- FEATURED CLIENT PROJECTS -->
+  <section class="band band-white" id="work">
+    <div class="inner">
+      <div class="sec-head">
+        <span class="kicker amber">Real Shop Projects</span>
+        <h2>Software Built &amp; Tested for Local Businesses</h2>
+        <p>Two custom desktop software suites engineered around the daily counter needs of businesses in Mandsaur.</p>
+      </div>
+
+      <div class="projects-grid">
+        <!-- PROJECT 1: SHREE BALAJI 3D ALIGNMENT -->
+        <article class="project-card">
+          <div class="project-banner banner-balaji">
+            <div>
+              <div class="status-chip"><span class="live-dot"></span>Live at Client Shop</div>
+              <h3>Shree Balaji 3D Alignment</h3>
+              <p>Automobile &amp; Car Service Workshop Billing Software</p>
+            </div>
+            <div class="project-ver">v2.0</div>
+          </div>
+
+          <div class="project-body">
+            <div>
+              <p class="project-summary">Upgraded for fast workshop counter billing, vehicle-wise tracking, smooth migration of older records, and reliable daily cloud safety.</p>
+              <ul class="check-list">
+                <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Vehicle number (REG NO) search &amp; customer auto-fill with KM / service items</li>
+                <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Bank-style customer &amp; vehicle passbook ledger with payment dates &amp; PDF</li>
+                <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Safe legacy billing data migration into SQLite (WAL mode)</li>
+                <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>3-slot Google Drive backup (2-file rolling copy) &amp; 1-click PC restore</li>
+                <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>System Date Guard, encrypted Admin PIN &amp; saved screen zoom</li>
+              </ul>
+              <div class="tag-row">
+                <span class="arch-tag">SQLite WAL</span>
+                <span class="arch-tag">A4 PDF Print</span>
+                <span class="arch-tag">Data Migration</span>
+                <span class="arch-tag">Drive Sync</span>
+              </div>
+            </div>
+            <a href="https://wa.me/917247489015?text=Hello%20Jitendra%2C%20I%20saw%20the%20Shree%20Balaji%203D%20Alignment%20software%20project%20and%20want%20something%20similar%20for%20my%20shop." target="_blank" rel="noopener" class="btn-outline-dark">Build Similar for My Workshop →</a>
+          </div>
+        </article>
+
+        <!-- PROJECT 2: SAWALIYA ENTERPRISES -->
+        <article class="project-card">
+          <div class="project-banner banner-sawaliya">
+            <div>
+              <div class="status-chip"><span class="done-dot"></span>Completed Production Suite</div>
+              <h3>Sawaliya Enterprises</h3>
+              <p>Hardware, Cement &amp; Building Material Billing Suite</p>
+            </div>
+            <div class="project-ver">v4.0</div>
+          </div>
+
+          <div class="project-body">
+            <div>
+              <p class="project-summary">A high-capacity offline billing and inventory platform designed for hardware traders needing clean invoices, stock control, and dependable backups.</p>
+              <ul class="check-list">
+                <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Multi-mode billing for GST Tax Invoices (HSN, CGST/SGST &amp; IGST), Estimates &amp; Quotations</li>
+                <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Built-in Stock Manager with purchase entries, live balance &amp; low-stock alerts</li>
+                <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Bank-style party khata passbook with installment tracking &amp; PDF statements</li>
+                <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>3-slot scheduled Google Drive backup &amp; 1-click new-laptop recovery</li>
+                <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Hardened offline security, encrypted Admin PIN &amp; saved zoom shortcuts</li>
+              </ul>
+              <div class="tag-row">
+                <span class="arch-tag">GST &amp; Estimates</span>
+                <span class="arch-tag">Stock Manager</span>
+                <span class="arch-tag">Passbook Ledger</span>
+                <span class="arch-tag">Cloud Backup</span>
+              </div>
+            </div>
+            <a href="https://wa.me/917247489015?text=Hello%20Jitendra%2C%20I%20saw%20the%20Sawaliya%20Enterprises%20software%20project%20and%20want%20details%20for%20my%20business." target="_blank" rel="noopener" class="btn-outline-dark">Build Similar for My Shop →</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ALL SERVICES / WHAT ELSE WE BUILD -->
+  <section class="band band-mist" id="services">
+    <div class="inner">
+      <div class="sec-head">
+        <span class="kicker">What We Build</span>
+        <h2>Complete Custom Shop Solutions</h2>
+        <p>Beyond these two projects, JP Software Solution develops custom offline desktop systems tailored to different local trades.</p>
+      </div>
+
+      <div class="services-grid">
+        <div class="service-card">
+          <div class="icon-box ib-teal">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+          </div>
+          <h3>Retail &amp; General Store Billing</h3>
+          <p>Clean counter billing, item search, discount calculation, and fast receipt printing for hardware, electrical, kirana, and general shops.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="icon-box ib-amber">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="7" cy="17" r="2"/><circle cx="17" cy="17" r="2"/><path d="M5 17H3v-6l2-5h9l4 5h3v6h-2"/><line x1="9" y1="17" x2="15" y2="17"/></svg>
+          </div>
+          <h3>Automobile &amp; Workshop Suites</h3>
+          <p>Vehicle-wise service history, alignment &amp; spare-part billing, KM reading logs, and repeat customer auto-fill.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="icon-box ib-emerald">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+          </div>
+          <h3>Khata &amp; Payment Management</h3>
+          <p>Bank-style party ledgers, Udhar-Jama tracking, partial payment entries across Cash/UPI/Bank, and printable statements.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="icon-box ib-slate">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg>
+          </div>
+          <h3>Stock &amp; Inventory Control</h3>
+          <p>Purchase inward logs, automatic quantity tracking, non-blocking low-stock reminders, and clean stock movement reports.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="icon-box ib-teal">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
+          </div>
+          <h3>Custom PDF &amp; Print Formats</h3>
+          <p>Tailored A4 and thermal invoice designs with your shop logo, bank/UPI details, terms, GST breakdowns, and signatory blocks.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="icon-box ib-amber">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"/></svg>
+          </div>
+          <h3>Data Migration &amp; Drive Backup</h3>
+          <p>Safe upgrades from older billing files to modern SQLite databases, paired with scheduled Google Drive backup and PC recovery setup.</p>
+        </div>
+      </div>
+
+      <!-- 4-Step Working Process -->
+      <div class="process-row">
+        <div class="process-step">
+          <span class="step-num">1</span>
+          <div><strong>Share Your Need</strong><span>Send a sample of your current bill book and explain how your counter runs.</span></div>
+        </div>
+        <div class="process-step">
+          <span class="step-num">2</span>
+          <div><strong>Custom Build</strong><span>Your screens, print layout, ledgers, and stock rules are built to fit your shop.</span></div>
+        </div>
+        <div class="process-step">
+          <span class="step-num">3</span>
+          <div><strong>Install &amp; Sync</strong><span>Setup on your Windows PC with Google Drive backup connected to your shop Gmail.</span></div>
+        </div>
+        <div class="process-step">
+          <span class="step-num">4</span>
+          <div><strong>Direct Support</strong><span>Hands-on training and direct WhatsApp/call assistance from the developer.</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT FOUNDER -->
+  <section class="band band-white" id="about">
+    <div class="inner">
+      <div class="sec-head">
+        <span class="kicker">Meet The Developer</span>
+        <h2>Built With Practical Shop Experience</h2>
+      </div>
+
+      <div class="founder-card">
+        <div class="photo-frame">
+          <div class="photo-inner">
+            <img src="jitendra.jpg" alt="Jitendra Patidar - Founder of JP Software Solution" decoding="async" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+            <div class="photo-fallback">JP</div>
+          </div>
+        </div>
+
+        <div class="founder-copy">
+          <h3>Jitendra Patidar</h3>
+          <div class="founder-role">Founder, JP Software Solution • Mandsaur, Madhya Pradesh</div>
+          <p>I build fast, lightweight offline desktop software tailored for local businesses on Windows PCs and laptops. My focus is keeping everyday billing simple for staff while protecting business owners with clean SQLite storage, encrypted Admin PIN locks, accurate passbook accounting, and dependable Google Drive backups.</p>
+          <div class="skill-chips">
+            <span class="chip">ElectronJS + SQLite</span>
+            <span class="chip">GST &amp; Estimate Billing</span>
+            <span class="chip">Passbook Ledgers</span>
+            <span class="chip">Stock Management</span>
+            <span class="chip">Google Drive Sync</span>
+            <span class="chip">Hardened Security</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CUSTOMER REVIEWS (Auto-loaded from customer-reviews.json) -->
+  <section class="band band-soft" id="reviews">
+    <div class="inner">
+      <div class="sec-head">
+        <span class="kicker amber">Client Feedback</span>
+        <h2>Customer Reviews</h2>
+        <p>What local shop owners say about using custom offline billing software from JP Software Solution.</p>
+      </div>
+      <div class="reviews-grid" id="reviewsContainer"></div>
+    </div>
+  </section>
+
+  <!-- FAQ ACCORDION -->
+  <section class="band band-white" id="faq">
+    <div class="inner">
+      <div class="sec-head">
+        <span class="kicker">Common Questions</span>
+        <h2>Frequently Asked Questions</h2>
+        <p>Quick answers to the most common questions shop owners ask before switching to digital billing.</p>
+      </div>
+
+      <div class="faq-list">
+        <div class="faq-item open">
+          <button type="button" class="faq-q" aria-expanded="true">
+            <span>Does the software work smoothly when there is no internet?</span>
+            <span class="faq-plus">+</span>
+          </button>
+          <div class="faq-a">Yes. Billing, customer lookup, passbook statements, stock updates, and A4/thermal PDF printing all run locally on your Windows PC using SQLite. Internet is only needed for scheduled Google Drive cloud backups.</div>
+        </div>
+
+        <div class="faq-item">
+          <button type="button" class="faq-q" aria-expanded="false">
+            <span>What happens to my records if my laptop stops working or Windows crashes?</span>
+            <span class="faq-plus">+</span>
+          </button>
+          <div class="faq-a">When connected to your own Gmail account, the software schedules automatic rolling snapshots directly to your Google Drive. On a new PC, simply reconnect the same Gmail and use the built-in restore option to bring back your saved database.</div>
+        </div>
+
+        <div class="faq-item">
+          <button type="button" class="faq-q" aria-expanded="false">
+            <span>Are there monthly cloud server or subscription fees?</span>
+            <span class="faq-plus">+</span>
+          </button>
+          <div class="faq-a">No monthly server charges are required because your database runs locally on your computer and backs up to your own free Google Drive storage. Pricing is customized once based on the exact features your shop needs.</div>
+        </div>
+
+        <div class="faq-item">
+          <button type="button" class="faq-q" aria-expanded="false">
+            <span>Can the invoice format match my existing printed bill book?</span>
+            <span class="faq-plus">+</span>
+          </button>
+          <div class="faq-a">Yes. Share a photo or sample of your current bill, and your shop name, logo, address, GST/bank details, vehicle or delivery fields, and print size can typically be customized to match.</div>
+        </div>
+
+        <div class="faq-item">
+          <button type="button" class="faq-q" aria-expanded="false">
+            <span>Can old records from another file or earlier software be migrated?</span>
+            <span class="faq-plus">+</span>
+          </button>
+          <div class="faq-a">In most cases, yes. After reviewing your existing data file format, old bills and customer payment histories can generally be imported cleanly into the new SQLite database so you do not start from scratch.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT & WHATSAPP INQUIRY -->
+  <section class="band band-dark" id="contact">
+    <div class="inner">
+      <div class="contact-grid">
+        <div>
+          <span class="kicker on-dark">Start Your Project</span>
+          <h2 style="font-size:clamp(1.85rem,3.6vw,2.4rem); font-weight:900; letter-spacing:-0.025em; color:#FFFFFF; line-height:1.16; margin-bottom:12px;">Get Custom Software Built for Your Shop</h2>
+          <p style="color:#CBD5E1; font-size:0.99rem; max-width:480px;">Message directly on WhatsApp or share your shop requirement in the form—solutions and costs are tailored to the exact modules you choose.</p>
+
+          <div class="contact-details">
+            <div class="contact-row">
+              <div class="c-icon">
+                <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              </div>
+              <div><small>Location</small><strong>Mandsaur, Madhya Pradesh, India</strong></div>
+            </div>
+
+            <a href="https://wa.me/917247489015" target="_blank" rel="noopener" class="contact-row">
+              <div class="c-icon">
+                <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              </div>
+              <div><small>WhatsApp / Direct Call</small><strong>+91 7247489015</strong></div>
+            </a>
+
+            <a href="mailto:jitendrapatidar36920@gmail.com" class="contact-row">
+              <div class="c-icon">
+                <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              </div>
+              <div><small>Email</small><strong>jitendrapatidar36920@gmail.com</strong></div>
+            </a>
+
+            <a href="https://github.com/jitendrapatidardev" target="_blank" rel="noopener" class="contact-row">
+              <div class="c-icon">
+                <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+              </div>
+              <div><small>GitHub</small><strong>github.com/jitendrapatidardev</strong></div>
+            </a>
+          </div>
+        </div>
+
+        <div class="form-card">
+          <h3>Quick WhatsApp Inquiry</h3>
+          <p>Fill these 3 details to open a ready message directly with Jitendra.</p>
+          <form class="wa-form" id="waForm">
+            <div>
+              <label for="custName">Your Name / Shop Name</label>
+              <input type="text" id="custName" placeholder="e.g., Ramesh Traders" required />
+            </div>
+            <div>
+              <label for="softType">Software Requirement</label>
+              <select id="softType">
+                <option value="Custom Offline GST, Estimate & Quotation Billing">Custom Offline GST, Estimate &amp; Quotation Billing</option>
+                <option value="Hardware / Retail Billing + Stock Manager">Hardware / Retail Billing + Stock Manager</option>
+                <option value="Automobile / Service Center Billing Software">Automobile / Service Center Billing Software</option>
+                <option value="Customer & Passbook Payment Management">Customer &amp; Passbook Payment Management</option>
+                <option value="Complete Shop Suite + Google Drive Backup">Complete Shop Suite + Google Drive Backup</option>
+                <option value="Legacy Data Migration / Other Shop Software">Legacy Data Migration / Other Shop Software</option>
+              </select>
+            </div>
+            <div>
+              <label for="custCity">City / Village</label>
+              <input type="text" id="custCity" placeholder="e.g., Mandsaur" />
+            </div>
+            <button type="submit" class="btn-whatsapp">
+              <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+              Send Inquiry on WhatsApp
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
   <footer>
+    <div class="footer-links">
+      <a href="#projects">Software</a>
+      <a href="#work">Projects</a>
+      <a href="#services">Services</a>
+      <a href="#about">About</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#faq">FAQ</a>
+      <a href="./privacy.html">Privacy Policy</a>
+    </div>
     <p>© 2026 <strong>JP Software Solution</strong> | Developed by <strong>Jitendra Patidar</strong>.</p>
-    <p class="thanks-msg">Thank you for visiting our site!</p>
-    <p class="footer-sub">Custom Offline Billing • Customer &amp; Payment Management • Multi-Year Google Drive Backup • Mandsaur, MP</p>
+    <p class="footer-thanks">Thank you for visiting our site!</p>
+    <p class="footer-sub">Custom Offline Billing • Stock Manager • Passbook Ledger • Google Drive Backup • Mandsaur, MP</p>
   </footer>
 
-  <!-- Minimal Vanilla JS (Zero dependencies, < 2KB, 60fps smooth) -->
+  <!-- BACK TO TOP -->
+  <button type="button" class="to-top" id="toTopBtn" aria-label="Back to top">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 15l-6-6-6 6"/></svg>
+  </button>
+
+  <!-- FLOATING WHATSAPP -->
+  <a href="https://wa.me/917247489015?text=Hello%20Jitendra%2C%20I%20visited%20JP%20Software%20Solution%20and%20want%20to%20discuss%20custom%20software%20for%20my%20shop." target="_blank" rel="noopener" class="float-wa" aria-label="Chat on WhatsApp">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+    WhatsApp
+  </a>
+
+  <!-- LIGHTWEIGHT ZERO-DEPENDENCY VANILLA JS -->
   <script>
-    const menuBtn = document.getElementById('menuBtn');
-    const navLinks = document.getElementById('navLinks');
+    (function () {
+      'use strict';
 
-    menuBtn.addEventListener('click', () => {
-      navLinks.classList.toggle('active');
-    });
+      var siteNav = document.getElementById('siteNav');
+      var scrollProgress = document.getElementById('scrollProgress');
+      var toTopBtn = document.getElementById('toTopBtn');
+      var menuBtn = document.getElementById('menuBtn');
+      var navLinks = document.getElementById('navLinks');
+      var navAnchors = Array.prototype.slice.call(navLinks.querySelectorAll('a[href^="#"]'));
+      var trackedSections = navAnchors
+        .map(function (a) { return document.querySelector(a.getAttribute('href')); })
+        .filter(Boolean);
 
-    navLinks.querySelectorAll('a').forEach(link => {
-      link.addEventListener('click', () => navLinks.classList.remove('active'));
-    });
-
-    // Fallback reviews if customer-reviews.json is not uploaded yet
-    const fallbackReviews = [
-      {
-        shopName: "Shri Balaji Traders",
-        address: "Mandsaur, Madhya Pradesh",
-        rating: 5,
-        review: "Pehle hum copy par bill banate the jisme hisab milane mein bahut time lagta tha. JP Software Solution ne hamari shop ke format ke hisab se offline billing software banaya—ab bill aur udhar khata seconds mein taiyar ho jata hai."
-      },
-      {
-        shopName: "Sawaliya Enterprises",
-        address: "Mandsaur, Madhya Pradesh",
-        rating: 5,
-        review: "Bina internet ke bahut fast chalta hai aur GST व Estimate dono bill ek click mein ban jate hain. Settings mein Google Drive backup aur direct support service sabse best laga—koi monthly charge bhi nahi hai."
-      }
-    ];
-
-    function renderReviews(list) {
-      const container = document.getElementById('reviewsContainer');
-      container.innerHTML = '';
-
-      if (!Array.isArray(list) || list.length === 0) {
-        const empty = document.createElement('div');
-        empty.className = 'reviews-empty';
-        empty.textContent = 'Client reviews will appear here soon.';
-        container.appendChild(empty);
-        return;
-      }
-
-      const accents = ['card-amber', 'card-cyan', 'card-emerald', 'card-blue'];
-
-      list.forEach((item, idx) => {
-        const card = document.createElement('div');
-        card.className = 'card ' + accents[idx % accents.length];
-
-        const top = document.createElement('div');
-
-        const stars = document.createElement('div');
-        stars.className = 'review-stars';
-        const count = Math.min(5, Math.max(1, Number(item.rating) || 5));
-        stars.textContent = '★'.repeat(count) + '☆'.repeat(5 - count);
-
-        const quote = document.createElement('p');
-        quote.className = 'review-quote';
-        quote.textContent = '"' + (item.review || '') + '"';
-
-        top.appendChild(stars);
-        top.appendChild(quote);
-
-        const meta = document.createElement('div');
-        meta.className = 'reviewer-meta';
-
-        const nameEl = document.createElement('strong');
-        nameEl.textContent = item.shopName || 'Verified Shop Client';
-
-        const addrEl = document.createElement('span');
-        addrEl.textContent = '📍 ' + (item.address || 'Madhya Pradesh');
-
-        meta.appendChild(nameEl);
-        meta.appendChild(addrEl);
-
-        card.appendChild(top);
-        card.appendChild(meta);
-        container.appendChild(card);
+      // Mobile Menu Toggle
+      menuBtn.addEventListener('click', function () {
+        var open = navLinks.classList.toggle('active');
+        menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
       });
-    }
 
-    // Automatically load customer-reviews.json from the same repository
-    fetch('./customer-reviews.json', { cache: 'no-cache' })
-      .then(res => {
-        if (!res.ok) throw new Error('Not found');
-        return res.json();
-      })
-      .then(data => renderReviews(data))
-      .catch(() => renderReviews(fallbackReviews));
+      navAnchors.forEach(function (link) {
+        link.addEventListener('click', function () {
+          navLinks.classList.remove('active');
+          menuBtn.setAttribute('aria-expanded', 'false');
+        });
+      });
 
-    document.getElementById('waForm').addEventListener('submit', function (e) {
-      e.preventDefault();
-      const name = document.getElementById('custName').value.trim();
-      const type = document.getElementById('softType').value;
-      const city = document.getElementById('custCity').value.trim() || 'Not specified';
-      const msg = `Hello Jitendra,
-Name / Shop Name: ${name}
-Software Requirement: ${type}
-Location: ${city}
-Please share details.`;
-      window.open('https://wa.me/917247489015?text=' + encodeURIComponent(msg), '_blank', 'noopener');
-    });
+      // Back to Top
+      toTopBtn.addEventListener('click', function () {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      });
+
+      // Lightweight Scroll Handler (GPU transform scaleX + passive listener)
+      var ticking = false;
+      function updateOnScroll() {
+        ticking = false;
+        var scrollTop = window.scrollY || document.documentElement.scrollTop;
+        var docH = document.documentElement.scrollHeight - window.innerHeight;
+        var ratio = docH > 0 ? Math.min(1, Math.max(0, scrollTop / docH)) : 0;
+        scrollProgress.style.transform = 'scaleX(' + ratio.toFixed(4) + ')';
+
+        siteNav.classList.toggle('scrolled', scrollTop > 16);
+        toTopBtn.classList.toggle('show', scrollTop > 420);
+
+        var currentId = '';
+        for (var i = 0; i < trackedSections.length; i++) {
+          if (trackedSections[i].getBoundingClientRect().top <= 170) {
+            currentId = trackedSections[i].id;
+          }
+        }
+        navAnchors.forEach(function (a) {
+          a.classList.toggle('active', a.getAttribute('href') === '#' + currentId);
+        });
+      }
+
+      window.addEventListener('scroll', function () {
+        if (!ticking) {
+          ticking = true;
+          window.requestAnimationFrame(updateOnScroll);
+        }
+      }, { passive: true });
+      updateOnScroll();
+
+      // Interactive Hero Billing Mockup Switcher
+      var mockData = {
+        gst: {
+          no: 'Tax Invoice #SE-0148',
+          party: 'Sample Hardware Customer • 18-12-2026',
+          badge: 'HSN & GST',
+          badgeCls: 'mock-badge',
+          rows: [
+            ['PVC Pipe Set (Sample)', '4 × 450', '₹ 1,800'],
+            ['Fitting Material', '2 × 600', '₹ 1,200'],
+            ['CGST + SGST (18%)', 'Auto', '₹ 540']
+          ],
+          totalLabel: 'Grand Total (Rounded)',
+          subNote: 'Ready for A4 Print & PDF',
+          total: '₹ 3,540.00'
+        },
+        estimate: {
+          no: 'Estimate Bill #EST-0294',
+          party: 'Walk-In Counter Buyer • 18-12-2026',
+          badge: 'STOCK LINKED',
+          badgeCls: 'mock-badge slate',
+          rows: [
+            ['Building Cement Bags', '10 × 380', '₹ 3,800'],
+            ['Paint Bucket (10L)', '1 × 1,650', '₹ 1,650'],
+            ['Paid Received (UPI)', 'Entry', '₹ 5,450']
+          ],
+          totalLabel: 'Net Counter Total',
+          subNote: 'Passbook & Stock Updated',
+          total: '₹ 5,450.00'
+        },
+        quotation: {
+          no: 'Quotation #QUOT-0082',
+          party: 'Rate Inquiry • Valid 7 Days',
+          badge: 'ESTIMATE ONLY',
+          badgeCls: 'mock-badge amber',
+          rows: [
+            ['3D Wheel Alignment', '1 Service', '₹ 400'],
+            ['Wheel Balancing (4)', '4 × 100', '₹ 400'],
+            ['Weights / Checkup', 'Approx.', '₹ 150']
+          ],
+          totalLabel: 'Estimated Budget',
+          subNote: 'Shareable PDF Rate Quote',
+          total: '₹ 950.00'
+        }
+      };
+
+      var mockBtns = document.querySelectorAll('.mock-tab-btn');
+      var mockContent = document.getElementById('mockContent');
+      var mockRows = document.getElementById('mockRows');
+
+      mockBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var mode = btn.getAttribute('data-mode');
+          var d = mockData[mode];
+          if (!d) return;
+
+          mockBtns.forEach(function (b) {
+            var active = b === btn;
+            b.classList.toggle('active', active);
+            b.setAttribute('aria-selected', active ? 'true' : 'false');
+          });
+
+          mockContent.classList.add('switching');
+          window.setTimeout(function () {
+            document.getElementById('mockBillNo').textContent = d.no;
+            document.getElementById('mockParty').textContent = d.party;
+            var badge = document.getElementById('mockBadge');
+            badge.textContent = d.badge;
+            badge.className = d.badgeCls;
+
+            mockRows.innerHTML = '';
+            d.rows.forEach(function (r) {
+              var tr = document.createElement('tr');
+              var td1 = document.createElement('td');
+              td1.textContent = r[0];
+              var td2 = document.createElement('td');
+              td2.className = 'num tabular';
+              td2.textContent = r[1];
+              var td3 = document.createElement('td');
+              td3.className = 'num tabular';
+              td3.textContent = r[2];
+              tr.appendChild(td1);
+              tr.appendChild(td2);
+              tr.appendChild(td3);
+              mockRows.appendChild(tr);
+            });
+
+            document.getElementById('mockTotalLabel').textContent = d.totalLabel;
+            document.getElementById('mockSubNote').textContent = d.subNote;
+            document.getElementById('mockTotalVal').textContent = d.total;
+            mockContent.classList.remove('switching');
+          }, 110);
+        });
+      });
+
+      // Explore Software Tabs
+      var expTabs = document.querySelectorAll('.exp-tab');
+      var expPanels = document.querySelectorAll('.exp-panel');
+
+      expTabs.forEach(function (tab) {
+        tab.addEventListener('click', function () {
+          var target = tab.getAttribute('data-tab');
+          expTabs.forEach(function (t) {
+            var on = t === tab;
+            t.classList.toggle('active', on);
+            t.setAttribute('aria-selected', on ? 'true' : 'false');
+          });
+          expPanels.forEach(function (p) {
+            p.classList.toggle('active', p.id === 'panel-' + target);
+          });
+        });
+      });
+
+      // FAQ Accordion
+      var faqItems = document.querySelectorAll('.faq-item');
+      faqItems.forEach(function (item) {
+        var btn = item.querySelector('.faq-q');
+        btn.addEventListener('click', function () {
+          var isOpen = item.classList.contains('open');
+          faqItems.forEach(function (other) {
+            other.classList.remove('open');
+            other.querySelector('.faq-q').setAttribute('aria-expanded', 'false');
+          });
+          if (!isOpen) {
+            item.classList.add('open');
+            btn.setAttribute('aria-expanded', 'true');
+          }
+        });
+      });
+
+      // Subtle Transform-Only Pop Enhancement on Scroll (NO element is ever hidden at opacity:0!)
+      if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        var targets = document.querySelectorAll('.project-card, .service-card, .founder-card');
+        var io = new IntersectionObserver(function (entries, observer) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('pop-in');
+              observer.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.08 });
+        targets.forEach(function (el) {
+          if (el.getBoundingClientRect().top > window.innerHeight * 0.92) {
+            io.observe(el);
+          }
+        });
+      }
+
+      // Dynamic Customer Reviews Loader (Preserves customer-reviews.json compatibility)
+      var fallbackReviews = [
+        {
+          shopName: 'Shree Balaji 3D Alignment',
+          address: 'Mandsaur, Madhya Pradesh',
+          rating: 5,
+          review: 'Pehle hum copy par bill banate the jisme hisab milane mein bahut time lagta tha. JP Software Solution ne hamari shop ke format ke hisab se offline billing software banaya—ab bill aur udhar khata seconds mein taiyar ho jata hai.'
+        },
+        {
+          shopName: 'Sawaliya Enterprises',
+          address: 'Mandsaur, Madhya Pradesh',
+          rating: 5,
+          review: 'Bina internet ke bahut fast chalta hai aur GST, Estimate व Quotation bill ek click mein ban jate hain. Settings mein Google Drive backup aur direct support service sabse best laga—koi monthly charge bhi nahi hai.'
+        }
+      ];
+
+      function renderReviews(list) {
+        var container = document.getElementById('reviewsContainer');
+        container.innerHTML = '';
+
+        if (!Array.isArray(list) || list.length === 0) {
+          var empty = document.createElement('div');
+          empty.className = 'reviews-empty';
+          empty.textContent = 'Client reviews will appear here soon.';
+          container.appendChild(empty);
+          return;
+        }
+
+        list.forEach(function (item, idx) {
+          var card = document.createElement('div');
+          card.className = 'review-card' + (idx % 2 === 1 ? ' alt' : '');
+
+          var top = document.createElement('div');
+
+          var stars = document.createElement('div');
+          stars.className = 'review-stars';
+          var count = Math.min(5, Math.max(1, Number(item.rating) || 5));
+          stars.textContent = '★'.repeat(count) + '☆'.repeat(5 - count);
+
+          var quote = document.createElement('p');
+          quote.className = 'review-quote';
+          quote.textContent = '"' + (item.review || '') + '"';
+
+          top.appendChild(stars);
+          top.appendChild(quote);
+
+          var author = document.createElement('div');
+          author.className = 'review-author';
+
+          var nameEl = document.createElement('strong');
+          nameEl.textContent = item.shopName || 'Verified Shop Client';
+
+          var addrEl = document.createElement('span');
+          addrEl.textContent = item.address || 'Madhya Pradesh';
+
+          author.appendChild(nameEl);
+          author.appendChild(addrEl);
+
+          card.appendChild(top);
+          card.appendChild(author);
+          container.appendChild(card);
+        });
+      }
+
+      fetch('./customer-reviews.json', { cache: 'no-cache' })
+        .then(function (res) {
+          if (!res.ok) throw new Error('Not found');
+          return res.json();
+        })
+        .then(function (data) { renderReviews(data); })
+        .catch(function () { renderReviews(fallbackReviews); });
+
+      // WhatsApp Inquiry Form
+      document.getElementById('waForm').addEventListener('submit', function (e) {
+        e.preventDefault();
+        var name = document.getElementById('custName').value.trim();
+        var type = document.getElementById('softType').value;
+        var city = document.getElementById('custCity').value.trim() || 'Not specified';
+        var msg = 'Hello Jitendra,\nName / Shop Name: ' + name + '\nSoftware Requirement: ' + type + '\nLocation: ' + city + '\nPlease share details.';
+        window.open('https://wa.me/917247489015?text=' + encodeURIComponent(msg), '_blank', 'noopener');
+      });
+    })();
   </script>
-
 </body>
 </html>
+
